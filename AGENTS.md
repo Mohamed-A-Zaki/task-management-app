@@ -1,0 +1,38 @@
+# Project rules: spec-driven development
+
+This project is built from approved specs, in a fixed order:
+
+Features + PRDs -> TDRs -> Design System -> Product Design (client approval) -> Database Design -> Architecture -> Tasks -> Implementation
+
+A big project is organized as epics -> features -> tasks (optionally mirrored to GitHub issues with `/sdd:tracker`) and built **one feature at a time** (`docs/features/`): Planned later -> Specifying -> Designing -> Planning -> Building -> Done.
+
+Everything the process produces lives in `docs/` (specs and plan only). Application code lives at the project root, laid out as `docs/ARCHITECTURE.md` says.
+
+## How to work
+
+- **Implementing a task:** use `task-implementer` directly; it needs nothing else. One new session per task.
+- **Everything else:** start with the `spec-driven-development` skill (in `.agents/skills`). It detects where the project is, runs the next step with the right skill, stops between steps to confirm, and asks only at decision points.
+- Steps, gates, and statuses are defined in `.agents/skills/spec-driven-development/references/steps.md`. Read only the section for the current step.
+- Skills: `prd-writer`, `tdr-writer`, `design-system-builder`, `product-designer`, `database-designer`, `architecture-builder`, `task-planner`, `task-implementer`, `sdd-code-review`, `sdd-refactor`. Slash commands you run yourself: `/sdd:tracker` (GitHub issues), `/sdd:pr` (branch, commit, push, pull request, merge, delete branch), and `/sdd:parallel` (which tasks can run at the same time).
+- Checker (run from the project root): `python3 .agents/skills/spec-driven-development/scripts/sdd_check.py status | context TASK-NNN | tests <ID|release> | check | linkify | index | impact <ID> | facts | feature FEAT-NNN [--set Stage] | parallel [FEAT-NNN] | tracker | tracker-diff FILE | set-issue ID N | labels`. `check` must report 0 errors before moving to the next step.
+
+## Rules (always)
+
+- UI tasks are built from Approved screens in `docs/design/`. Checks follow `docs/QUALITY.md` and the task's Risk.
+- Agents `sdd-qa` and `sdd-reviewer` (Claude Code, Codex) are for High risk tasks and finished features only.
+- Write code only for a task whose status is `Ready` in `docs/tasks/`, using `task-implementer`. One task at a time. Code goes at the project root, never inside `docs/`.
+- Never build on anything marked `Not decided yet`, `Not approved`, or `Blocked`. A recommended option is not a decision.
+- Never edit a decided spec. Record a new decision and mark the old one `Superseded by ...`, then update everything that referenced it (use `impact <ID>`), in step order.
+- Stop and ask before moving from one step to the next, and between implemented tasks.
+- No ad hoc changes: every code change is a task (Build, Fix, or Refactor) and every spec change is a new decision. When the user reports a bug or issue (`bug: ...`), triage it first (defect, spec gap, works as specified, new requirement, structure problem), confirm the route, then follow it. Stay inside this system.
+- Work on one feature at a time and read only that feature's records.
+- To see which tasks can be worked on at the same time, the user runs `/sdd:parallel`; it only reports (waves of tasks with finished dependencies and disjoint `Touches`); never start work in parallel unasked.
+- If something is unclear, ask it as a choice question (recommended option first, last option "Not decided yet"). Do not assume.
+- If a spec must change while planning or coding, stop and go back to the step that owns it.
+- Every reference to another record is a clickable relative link; run `linkify` after writing.
+- Do not commit, push, or deploy unless asked.
+- Talk to the user in their language; write all files in English.
+- The user can say "stop and save" at any time; resume later with "continue".
+- If `docs/tracker.md` is enabled, remind the user to run `/sdd:tracker sync` after steps and tasks; never run it unasked. GitHub issues created outside the plan are triaged, not ignored; an issue closed on GitHub does not make a task Done until it is verified.
+- Scaffolding and generation use the stack's CLIs (the commands recorded in the TDRs), never hand-written boilerplate: create the project with the framework's create command, add dependencies with the package manager, add library components and migrations with their CLIs.
+- Tasks are right-sized slices (not single steps, not whole features) and live in `docs/tasks/<feature-folder>/`.
