@@ -3,7 +3,7 @@
 - **Status:** Approved
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-001](../features/FEAT-001-registration-and-sign-in.md)
-- **Related:** [PRD-002](PRD-002-sign-in-methods.md), [PRD-003](PRD-003-password-minimum.md)
+- **Related:** [PRD-014](PRD-014-sign-in-completion.md), [PRD-003](PRD-003-password-minimum.md)
 
 ## Context
 Teams need to identify colleagues. The timing of name collection was unclear.

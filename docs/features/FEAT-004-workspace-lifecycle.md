@@ -1,6 +1,6 @@
 # FEAT-004: Workspace lifecycle
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-002](../epics/EPIC-002-workspaces-and-members.md)
 - **Depends on:** [FEAT-001](FEAT-001-registration-and-sign-in.md)

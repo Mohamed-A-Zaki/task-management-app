@@ -3,7 +3,7 @@
 - **Status:** Approved
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-001](../features/FEAT-001-registration-and-sign-in.md)
-- **Related:** [PRD-002](PRD-002-sign-in-methods.md), [PRD-011](PRD-011-session-duration.md)
+- **Related:** [PRD-014](PRD-014-sign-in-completion.md), [PRD-011](PRD-011-session-duration.md)
 
 ## Context
 Repeated guesses require friction. A shared error avoids disclosing registered addresses.

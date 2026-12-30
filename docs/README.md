@@ -11,7 +11,7 @@ Features + PRDs -> TDRs -> Design System -> Product Design -> Database Design ->
 <!-- sdd:index:start -->
 | # | Step | Output | Items | Approved | Not approved | Blocked | Gate |
 |---|---|---|---|---|---|---|---|
-| 1 | PRDs | [`prds/README.md`](prds/README.md) | 11 | 11 | 0 | 0 | passed |
+| 1 | PRDs | [`prds/README.md`](prds/README.md) | 88 | 87 | 0 | 0 | passed |
 | 2 | TDRs | `tdrs/README.md` (not created yet) | 0 | 0 | 0 | 0 | - |
 | 3 | Design System | `design-system/README.md` (not created yet) | 0 | 0 | 0 | 0 | - |
 | 4 | Product Design | `design/README.md` (not created yet) | 0 | 0 | 0 | 0 | - |
@@ -23,9 +23,9 @@ Features + PRDs -> TDRs -> Design System -> Product Design -> Database Design ->
 | Epic | Status | Features done/total |
 |---|---|---|
 | EPIC-001 Identity | Active | 0/3 |
-| EPIC-002 Workspaces and members | Planned later | 0/3 |
-| EPIC-003 Permissions | Planned later | 0/2 |
-| EPIC-004 Work hierarchy | Planned later | 0/3 |
+| EPIC-002 Workspaces and members | Active | 0/3 |
+| EPIC-003 Permissions | Active | 0/2 |
+| EPIC-004 Work hierarchy | Active | 0/3 |
 | EPIC-005 Tasks | Planned later | 0/4 |
 | EPIC-006 Collaboration basics | Planned later | 0/3 |
 | EPIC-007 Core views | Planned later | 0/5 |
@@ -49,17 +49,17 @@ Features + PRDs -> TDRs -> Design System -> Product Design -> Database Design ->
 
 | Feature | Status | PRDs | Tasks done/total | Next |
 |---|---|---|---|---|
-| FEAT-001 Registration and sign-in | Designing | 11/11 | 0/0 | ready for Planning (run TDR/design/DB/ARCH skills first if the feature needs new decisions) |
-| FEAT-002 Account security | Planned later | 0/0 | 0/0 | start specifying (write its PRDs) |
-| FEAT-003 Personal profile | Planned later | 0/0 | 0/0 | start specifying (write its PRDs) |
-| FEAT-004 Workspace lifecycle | Planned later | 0/0 | 0/0 | start specifying (write its PRDs) |
-| FEAT-005 Membership | Planned later | 0/0 | 0/0 | start specifying (write its PRDs) |
-| FEAT-006 Teams | Planned later | 0/0 | 0/0 | start specifying (write its PRDs) |
-| FEAT-007 Access inheritance | Planned later | 0/0 | 0/0 | start specifying (write its PRDs) |
-| FEAT-008 Sharing and guests | Planned later | 0/0 | 0/0 | start specifying (write its PRDs) |
-| FEAT-009 Spaces and folders | Planned later | 0/0 | 0/0 | start specifying (write its PRDs) |
-| FEAT-010 Lists and lifecycle | Planned later | 0/0 | 0/0 | start specifying (write its PRDs) |
-| FEAT-011 Space preferences | Planned later | 0/0 | 0/0 | start specifying (write its PRDs) |
+| FEAT-001 Registration and sign-in | Designing | 10/10 | 0/0 | ready for Planning (run TDR/design/DB/ARCH skills first if the feature needs new decisions) |
+| FEAT-002 Account security | Designing | 9/9 | 0/0 | ready for Planning (run TDR/design/DB/ARCH skills first if the feature needs new decisions) |
+| FEAT-003 Personal profile | Designing | 10/10 | 0/0 | ready for Planning (run TDR/design/DB/ARCH skills first if the feature needs new decisions) |
+| FEAT-004 Workspace lifecycle | Designing | 8/8 | 0/0 | ready for Planning (run TDR/design/DB/ARCH skills first if the feature needs new decisions) |
+| FEAT-005 Membership | Designing | 8/8 | 0/0 | ready for Planning (run TDR/design/DB/ARCH skills first if the feature needs new decisions) |
+| FEAT-006 Teams | Designing | 7/7 | 0/0 | ready for Planning (run TDR/design/DB/ARCH skills first if the feature needs new decisions) |
+| FEAT-007 Access inheritance | Designing | 7/7 | 0/0 | ready for Planning (run TDR/design/DB/ARCH skills first if the feature needs new decisions) |
+| FEAT-008 Sharing and guests | Designing | 6/6 | 0/0 | ready for Planning (run TDR/design/DB/ARCH skills first if the feature needs new decisions) |
+| FEAT-009 Spaces and folders | Designing | 7/7 | 0/0 | ready for Planning (run TDR/design/DB/ARCH skills first if the feature needs new decisions) |
+| FEAT-010 Lists and lifecycle | Designing | 8/8 | 0/0 | ready for Planning (run TDR/design/DB/ARCH skills first if the feature needs new decisions) |
+| FEAT-011 Space preferences | Designing | 7/7 | 0/0 | ready for Planning (run TDR/design/DB/ARCH skills first if the feature needs new decisions) |
 | FEAT-012 Task management | Planned later | 0/0 | 0/0 | start specifying (write its PRDs) |
 | FEAT-013 Status workflows | Planned later | 0/0 | 0/0 | start specifying (write its PRDs) |
 | FEAT-014 Subtasks and checklists | Planned later | 0/0 | 0/0 | start specifying (write its PRDs) |

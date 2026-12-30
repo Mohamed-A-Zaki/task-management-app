@@ -3,7 +3,7 @@
 - **Status:** Approved
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-001](../features/FEAT-001-registration-and-sign-in.md)
-- **Related:** [PRD-002](PRD-002-sign-in-methods.md), [PRD-010](PRD-010-failed-sign-in-limit.md)
+- **Related:** [PRD-014](PRD-014-sign-in-completion.md), [PRD-010](PRD-010-failed-sign-in-limit.md)
 
 ## Context
 Returning users need continuity. Elapsed time and inactivity have separate meanings.

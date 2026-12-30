@@ -3,9 +3,9 @@
 | ID | Epic | Status | Summary |
 |---|---|---|---|
 | [EPIC-001](EPIC-001-identity.md) | Identity | Active | R1 covers Registration and sign-in, Account security, Personal profile. |
-| [EPIC-002](EPIC-002-workspaces-and-members.md) | Workspaces and members | Planned later | R1 covers Workspace lifecycle, Membership, Teams. |
-| [EPIC-003](EPIC-003-permissions.md) | Permissions | Planned later | R1 covers Access inheritance, Sharing and guests. |
-| [EPIC-004](EPIC-004-work-hierarchy.md) | Work hierarchy | Planned later | R1 covers Spaces and folders, Lists and lifecycle, Space preferences. |
+| [EPIC-002](EPIC-002-workspaces-and-members.md) | Workspaces and members | Active | R1 covers Workspace lifecycle, Membership, Teams. |
+| [EPIC-003](EPIC-003-permissions.md) | Permissions | Active | R1 covers Access inheritance, Sharing and guests. |
+| [EPIC-004](EPIC-004-work-hierarchy.md) | Work hierarchy | Active | R1 covers Spaces and folders, Lists and lifecycle, Space preferences. |
 | [EPIC-005](EPIC-005-tasks.md) | Tasks | Planned later | R1 covers Task management, Status workflows, Subtasks and checklists, Bulk operations. |
 | [EPIC-006](EPIC-006-collaboration-basics.md) | Collaboration basics | Planned later | R1 covers Task discussions, Attachments, Live activity. |
 | [EPIC-007](EPIC-007-core-views.md) | Core views | Planned later | R1 covers List and filters, Board, Calendar, Table, Activity and embeds. |

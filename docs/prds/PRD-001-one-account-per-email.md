@@ -3,7 +3,7 @@
 - **Status:** Approved
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-001](../features/FEAT-001-registration-and-sign-in.md)
-- **Related:** [PRD-002](PRD-002-sign-in-methods.md), [PRD-007](PRD-007-google-linking.md)
+- **Related:** [PRD-014](PRD-014-sign-in-completion.md), [PRD-007](PRD-007-google-linking.md)
 
 ## Context
 Membership can vary by workspace. Duplicate accounts would split a person's work.

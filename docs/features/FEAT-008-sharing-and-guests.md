@@ -1,6 +1,6 @@
 # FEAT-008: Sharing and guests
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-003](../epics/EPIC-003-permissions.md)
 - **Depends on:** [FEAT-007](FEAT-007-access-inheritance.md)

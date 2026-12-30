@@ -3,16 +3,16 @@
 | ID | Feature | Status | Depends on | Summary |
 |---|---|---|---|---|
 | [FEAT-001](FEAT-001-registration-and-sign-in.md) | Registration and sign-in | Designing | None | Verify email ownership and sign in by password or Google. |
-| [FEAT-002](FEAT-002-account-security.md) | Account security | Planned later | [FEAT-001](FEAT-001-registration-and-sign-in.md) | Protect access with authenticator codes and recovery codes. |
-| [FEAT-003](FEAT-003-personal-profile.md) | Personal profile | Planned later | [FEAT-001](FEAT-001-registration-and-sign-in.md) | Manage profile details, language and appearance. |
-| [FEAT-004](FEAT-004-workspace-lifecycle.md) | Workspace lifecycle | Planned later | [FEAT-001](FEAT-001-registration-and-sign-in.md) | Create, switch, transfer and recover workspaces. |
-| [FEAT-005](FEAT-005-membership.md) | Membership | Planned later | [FEAT-004](FEAT-004-workspace-lifecycle.md) | Invite people, assign roles and remove members. |
-| [FEAT-006](FEAT-006-teams.md) | Teams | Planned later | [FEAT-005](FEAT-005-membership.md) | Group members for assignments and mentions. |
-| [FEAT-007](FEAT-007-access-inheritance.md) | Access inheritance | Planned later | [FEAT-005](FEAT-005-membership.md) | Resolve public and private access through the hierarchy. |
-| [FEAT-008](FEAT-008-sharing-and-guests.md) | Sharing and guests | Planned later | [FEAT-007](FEAT-007-access-inheritance.md) | Grant scoped access without exposing unrelated content. |
-| [FEAT-009](FEAT-009-spaces-and-folders.md) | Spaces and folders | Planned later | [FEAT-007](FEAT-007-access-inheritance.md) | Organize departments and projects with optional subfolders. |
-| [FEAT-010](FEAT-010-lists-and-lifecycle.md) | Lists and lifecycle | Planned later | [FEAT-009](FEAT-009-spaces-and-folders.md) | Organize lists, move items, archive and restore deleted work. |
-| [FEAT-011](FEAT-011-space-preferences.md) | Space preferences | Planned later | [FEAT-009](FEAT-009-spaces-and-folders.md) | Enable optional capabilities and set location defaults. |
+| [FEAT-002](FEAT-002-account-security.md) | Account security | Designing | [FEAT-001](FEAT-001-registration-and-sign-in.md) | Protect access with authenticator codes and recovery codes. |
+| [FEAT-003](FEAT-003-personal-profile.md) | Personal profile | Designing | [FEAT-001](FEAT-001-registration-and-sign-in.md) | Manage profile details, language and appearance. |
+| [FEAT-004](FEAT-004-workspace-lifecycle.md) | Workspace lifecycle | Designing | [FEAT-001](FEAT-001-registration-and-sign-in.md) | Create, switch, transfer and recover workspaces. |
+| [FEAT-005](FEAT-005-membership.md) | Membership | Designing | [FEAT-004](FEAT-004-workspace-lifecycle.md) | Invite people, assign roles and remove members. |
+| [FEAT-006](FEAT-006-teams.md) | Teams | Designing | [FEAT-005](FEAT-005-membership.md) | Group members for assignments and mentions. |
+| [FEAT-007](FEAT-007-access-inheritance.md) | Access inheritance | Designing | [FEAT-005](FEAT-005-membership.md) | Resolve public and private access through the hierarchy. |
+| [FEAT-008](FEAT-008-sharing-and-guests.md) | Sharing and guests | Designing | [FEAT-007](FEAT-007-access-inheritance.md) | Grant scoped access without exposing unrelated content. |
+| [FEAT-009](FEAT-009-spaces-and-folders.md) | Spaces and folders | Designing | [FEAT-007](FEAT-007-access-inheritance.md) | Organize departments and projects with optional subfolders. |
+| [FEAT-010](FEAT-010-lists-and-lifecycle.md) | Lists and lifecycle | Designing | [FEAT-009](FEAT-009-spaces-and-folders.md) | Organize lists, move items, archive and restore deleted work. |
+| [FEAT-011](FEAT-011-space-preferences.md) | Space preferences | Designing | [FEAT-009](FEAT-009-spaces-and-folders.md) | Enable optional capabilities and set location defaults. |
 | [FEAT-012](FEAT-012-task-management.md) | Task management | Planned later | [FEAT-010](FEAT-010-lists-and-lifecycle.md) | Assign work with dates, priorities, tags and identifiers. |
 | [FEAT-013](FEAT-013-status-workflows.md) | Status workflows | Planned later | [FEAT-012](FEAT-012-task-management.md) | Customize inherited stages and map states when moving work. |
 | [FEAT-014](FEAT-014-subtasks-and-checklists.md) | Subtasks and checklists | Planned later | [FEAT-012](FEAT-012-task-management.md) | Break work into nested tasks and completion steps. |

@@ -3,7 +3,7 @@
 - **Status:** Approved
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-001](../features/FEAT-001-registration-and-sign-in.md)
-- **Related:** [PRD-001](PRD-001-one-account-per-email.md), [PRD-002](PRD-002-sign-in-methods.md), [PRD-006](PRD-006-google-verification.md)
+- **Related:** [PRD-001](PRD-001-one-account-per-email.md), [PRD-014](PRD-014-sign-in-completion.md), [PRD-006](PRD-006-google-verification.md)
 
 ## Context
 A matching address can identify an existing account. It does not by itself authorize linking.

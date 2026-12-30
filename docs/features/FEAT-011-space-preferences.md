@@ -1,6 +1,6 @@
 # FEAT-011: Space preferences
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-004](../epics/EPIC-004-work-hierarchy.md)
 - **Depends on:** [FEAT-009](FEAT-009-spaces-and-folders.md)

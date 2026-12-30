@@ -1,6 +1,6 @@
 # FEAT-005: Membership
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-002](../epics/EPIC-002-workspaces-and-members.md)
 - **Depends on:** [FEAT-004](FEAT-004-workspace-lifecycle.md)

@@ -1,6 +1,6 @@
 # FEAT-006: Teams
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-002](../epics/EPIC-002-workspaces-and-members.md)
 - **Depends on:** [FEAT-005](FEAT-005-membership.md)
