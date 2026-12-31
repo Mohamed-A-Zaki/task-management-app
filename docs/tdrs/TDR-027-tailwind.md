@@ -11,7 +11,7 @@ Registration controls must stay legible in both appearance modes. This decision 
 Provided by the user; no options were offered.
 
 ## Decision
-Use Tailwind CSS with the existing [design system](../../ref/DESIGN-SYSTEM.md) tokens and global styles in `src/app/styles/`. Follow the [version policy](README.md#version-policy).
+Use Tailwind CSS with the existing [design system](../design-system/tokens.md) tokens and global styles in `src/app/styles/`. Follow the [version policy](README.md#version-policy).
 
 ## Options considered
 ### A. Style the frontend with Tailwind CSS (chosen)

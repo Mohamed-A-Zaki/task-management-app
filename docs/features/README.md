@@ -2,7 +2,8 @@
 
 | ID | Feature | Status | Depends on | Summary |
 |---|---|---|---|---|
-| [FEAT-001](FEAT-001-registration-and-sign-in.md) | Registration and sign-in | Designing | None | Verify email ownership and sign in by password or Google. |
+| [FEAT-063](FEAT-063-project-foundation.md) | Project Foundation | Planning | None | Verify shared R1 infrastructure before identity implementation. |
+| [FEAT-001](FEAT-001-registration-and-sign-in.md) | Registration and sign-in | Planning | [FEAT-063](FEAT-063-project-foundation.md) | Verify email ownership and sign in by password or Google. |
 | [FEAT-002](FEAT-002-account-security.md) | Account security | Designing | [FEAT-001](FEAT-001-registration-and-sign-in.md) | Protect access with authenticator codes and recovery codes. |
 | [FEAT-003](FEAT-003-personal-profile.md) | Personal profile | Designing | [FEAT-001](FEAT-001-registration-and-sign-in.md) | Manage profile details, language and appearance. |
 | [FEAT-004](FEAT-004-workspace-lifecycle.md) | Workspace lifecycle | Designing | [FEAT-001](FEAT-001-registration-and-sign-in.md) | Create, switch, transfer and recover workspaces. |

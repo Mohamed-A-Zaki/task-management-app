@@ -2,6 +2,7 @@
 
 | ID | Epic | Status | Summary |
 |---|---|---|---|
+| [EPIC-025](EPIC-025-platform-foundation.md) | Platform Foundation | Active | R1 starts with Project Foundation. |
 | [EPIC-001](EPIC-001-identity.md) | Identity | Active | R1 covers Registration and sign-in, Account security, Personal profile. |
 | [EPIC-002](EPIC-002-workspaces-and-members.md) | Workspaces and members | Active | R1 covers Workspace lifecycle, Membership, Teams. |
 | [EPIC-003](EPIC-003-permissions.md) | Permissions | Active | R1 covers Access inheritance, Sharing and guests. |

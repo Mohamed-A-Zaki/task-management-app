@@ -2,6 +2,12 @@
 
 Open the [local review index](prototype/index.html). This interactive prototype covers [registration and sign-in](../features/FEAT-001-registration-and-sign-in.md) only. Use fictional values. No account, delivery, provider authorization or session is created. Passwords are never persisted.
 
+## R1 Project Foundation scope
+
+On 2026-12-31 the project owner approved option A for [FEAT-063](../features/FEAT-063-project-foundation.md). The foundation requires no standalone screens or component playground. Shared controls follow the [component inventory](../design-system/components.md) and [direction rules](../design-system/rtl-and-i18n.md). Verify [PRD-389](../prds/PRD-389-interface-direction.md) in both languages, including a language switch while a validation error is visible.
+
+[Access unavailable](#scr-014) and [Connection interrupted](#scr-015) illustrate existing shared states. All 15 screens and their approvals remain with [registration and sign-in](../features/FEAT-001-registration-and-sign-in.md). This scope approval does not establish implementation or test results.
+
 ## Flow map
 
 ```mermaid

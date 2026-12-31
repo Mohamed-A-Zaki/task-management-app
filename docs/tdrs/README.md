@@ -75,6 +75,10 @@
 | [TDR-067](TDR-067-observability.md) | Correlate logs, traces, errors and health signals | Approved |
 | [TDR-068](TDR-068-backup-recovery.md) | Use pgBackRest with continuous WAL archiving | Approved |
 | [TDR-069](TDR-069-code-quality.md) | Enforce module boundaries with ESLint and format with Prettier | Approved |
+| [TDR-070](TDR-070-identity-link-hmac.md) | Derive identity mail tokens with HMAC | Approved |
+| [TDR-071](TDR-071-prisma-session-store.md) | Use a Prisma adapter for express-session | Approved |
+| [TDR-072](TDR-072-persistent-cookie.md) | Renew persistent authentication cookies within browser limits | Approved |
+| [TDR-073](TDR-073-quality-commands.md) | Standardize npm quality scripts per project | Approved |
 
 ## Stack at a glance
 
@@ -149,6 +153,10 @@
 | observability | [Correlate logs, traces, errors and health signals](TDR-067-observability.md) |
 | backup-recovery | [Use pgBackRest with continuous WAL archiving](TDR-068-backup-recovery.md) |
 | code-quality | [Enforce module boundaries with ESLint and format with Prettier](TDR-069-code-quality.md) |
+| identity-link-hmac | [Derive identity mail tokens with HMAC](TDR-070-identity-link-hmac.md) |
+| prisma-session-store | [Use a Prisma adapter for express-session](TDR-071-prisma-session-store.md) |
+| persistent-cookie | [Renew persistent authentication cookies within browser limits](TDR-072-persistent-cookie.md) |
+| quality-commands | [Standardize npm quality scripts per project](TDR-073-quality-commands.md) |
 
 ## Version policy
 
@@ -164,6 +172,4 @@ No pending decisions in this group. The wider R1 technical review remains open.
 
 ## Deferred decisions
 
-- At database design, replace the obsolete provider-owned identity schema in [Identity section 3.1](../../ref/DATABASE.md). Do not generate migrations from that row.
-- Verify session store behavior and browser persistence before relying on the no-expiry rule. The adapter and cookie lifetime remain unspecified. [TDR-048](TDR-048-cookie-lax.md) resolves SameSite.
 - Resolve actual generator versions at project creation. The commands are templates until that review.
