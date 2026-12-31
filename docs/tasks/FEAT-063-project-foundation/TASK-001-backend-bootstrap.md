@@ -1,6 +1,6 @@
 # TASK-001: Bootstrap the NestJS backend
 
-- **Status:** Ready
+- **Status:** Done
 - **Date:** 2026-12-31
 - **Feature:** [FEAT-063](../../features/FEAT-063-project-foundation.md)
 - **Kind:** Build
@@ -42,4 +42,37 @@ None.
 Fully determined by the Approved specs listed in Sources. No options were offered.
 
 ## Spec changes
+None.
+
+## Implementation record
+
+- **Started:** 2026-12-31
+- **Finished:** 2026-12-31
+- **Result:** Done
+
+### Files
+| Path | Change | Purpose |
+|---|---|---|
+| backend/ | Created | Independent strict Nest API, foundation composition, npm lockfile, Vitest suites, quality scripts and production image |
+| .github/workflows/backend.yml | Created | Independent checks and Compose startup without publishing |
+| compose.prod.yaml, .env.example, .gitignore | Created | Internal API listener, runtime configuration and local environment exclusions |
+
+### Verification
+| # | Acceptance criterion | Check | Result |
+|---|---|---|---|
+| 1 | Independent locked build | npm ci, lint, typecheck, build, security and bootstrap tests on Node 26.15.0 with npm 11.21.3 | Local pass, 8 unit and 1 HTTP test. Hosted CI passed. |
+| 2 | Reject invalid inputs and broken builds | Empty file selection, unknown feature, intentionally failing assertion and null assignment (TS2322) each exited 1. Forbidden deep import and formatting drift rejected. Workflow has no publish step. | Passed locally. Hosted CI rejected invalid selections. |
+| 3 | Production startup | docker compose -f compose.prod.yaml up --build --wait --wait-timeout 60 api | Healthy. UID 1000, no TypeScript or .env in app directory. Internal GET / returned 404 as expected. |
+| 4 | Medium and closure evidence | npm run lint, npm run typecheck, npm run test:related -- backend/ .github/workflows/ compose.prod.yaml and npm run test:feature -- [FEAT-063](../../features/FEAT-063-project-foundation.md) | Passed locally and on GitHub Actions. |
+
+Commands run from the repository root: `npx --yes @nestjs/cli@12.1.0 new backend --package-manager npm --skip-git --strict`. Repeated in an empty temporary directory and confirmed strict ESM settings, independent lockfile and matching runtime dependencies except removed Observe integration.
+
+In backend: `npx nest generate module modules/foundation` (12.1.0), `npm uninstall @nestjs/observe @nestjs/mau oxlint oxlint-tsgolint`, `npm install -D eslint typescript-eslint @commitlint/cli @commitlint/config-conventional`, `npm install -D @nestjs/cli@12.1.0`. Initial audit and `npm audit fix --ignore-scripts` reported two moderate findings. Applied `npm pkg set overrides.minimatch=11.0.31` and `npm install`. Clean install, `npm run security` and Docker build audit reported zero vulnerabilities. Rebuilt successfully after removing the negative fixtures.
+
+[Backend run 52982774441](https://github.com/Mohamed-A-Zaki/task-management-app/actions/runs/52982774441) passed on commit `357432d`, including clean install, commit lint, quality checks, invalid selection checks, build, audit and Compose startup. This bootstrap has no business routes, database, migrations or UI. Staging is not provisioned.
+
+### Deviations
+None.
+
+### Follow-ups
 None.

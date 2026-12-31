@@ -1,0 +1,41 @@
+name: Backend
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 26.15.0
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+      - run: npm ci
+      - run: npm run commitlint -- --last
+        if: github.event_name == 'push'
+      - if: github.event_name == 'pull_request'
+        run: npm run commitlint -- --from "${{ github.event.pull_request.base.sha }}" --to "${{ github.event.pull_request.head.sha }}"
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm run test:related -- backend/ .github/workflows/ compose.prod.yaml
+      - name: Reject invalid selections
+        run: |
+          if npm run test:feature -- FEAT-999; then exit 1; fi
+          if npm run test:related; then exit 1; fi
+      - run: npm run build
+      - run: npm run security
+      - run: docker compose -f ../compose.prod.yaml up --build --wait --wait-timeout 60 api
+      - if: failure()
+        run: docker compose -f ../compose.prod.yaml logs api
+      - if: always()
+        run: docker compose -f ../compose.prod.yaml down

@@ -1,0 +1,10 @@
+services:
+  api:
+    build: ./backend
+    environment:
+      PORT: ${PORT:-3000}
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('node:net').connect(Number(process.env.PORT),'127.0.0.1').on('connect',function(){this.end()}).on('error',()=>process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 6
