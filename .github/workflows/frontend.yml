@@ -1,0 +1,44 @@
+name: Frontend
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 26.15.0
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm run commitlint -- --last
+        if: github.event_name == 'push'
+      - if: github.event_name == 'pull_request'
+        run: npm run commitlint -- --from "${{ github.event.pull_request.base.sha }}" --to "${{ github.event.pull_request.head.sha }}"
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm run test:related -- frontend/ .github/workflows/ compose.prod.yaml
+      - run: npm run test:feature -- FEAT-063
+      - name: Reject invalid selections
+        run: |
+          if npm run test:feature -- FEAT-999; then exit 1; fi
+          if npm run test:related; then exit 1; fi
+      - run: npm run build
+      - run: npm run security
+      - run: docker compose -f ../compose.prod.yaml up --build --wait --wait-timeout 60 frontend
+      - run: npx playwright install --with-deps chromium --only-shell
+      - run: npm run test:e2e
+      - if: failure()
+        run: docker compose -f ../compose.prod.yaml logs frontend
+      - if: always()
+        run: docker compose -f ../compose.prod.yaml down
