@@ -9,6 +9,7 @@
 - **Blocked by:** [TASK-008](TASK-008-server-permissions.md), [TASK-009](TASK-009-durable-delivery.md) must be Done
 - **Sources:** [PRD-387](../../prds/PRD-387-server-permissions.md), [PRD-385](../../prds/PRD-385-protected-access.md), [TDR-056](../../tdrs/TDR-056-realtime-gateway.md), [TDR-061](../../tdrs/TDR-061-permission-matrix.md), [ARCH-049](../../ARCHITECTURE.md#arch-049), [ARCH-051](../../ARCHITECTURE.md#arch-051), [quality matrix](../../QUALITY.md), [closure requirements](../../../ref/TECHNICAL.md)
 - **Touches:** backend/src/entrypoints/, backend/src/common/realtime/, backend/test/
+- **Issue:** [#101](https://github.com/Mohamed-A-Zaki/task-management-app/issues/101)
 
 ## What
 Serve authorized Socket.IO rooms through a separate Redis-backed gateway.

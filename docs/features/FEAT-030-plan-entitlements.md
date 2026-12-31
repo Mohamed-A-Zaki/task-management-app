@@ -4,6 +4,7 @@
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-010](../epics/EPIC-010-billing-and-limits.md)
 - **Depends on:** [FEAT-029](FEAT-029-subscriptions.md)
+- **Issue:** [#57](https://github.com/Mohamed-A-Zaki/task-management-app/issues/57)
 
 ## Summary
 Users can apply quotas and preserve excess data after downgrades. This contributes to billing and limits in R2.

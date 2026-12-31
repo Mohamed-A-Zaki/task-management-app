@@ -9,6 +9,7 @@
 - **Blocked by:** None
 - **Sources:** [PRD-384](../../prds/PRD-384-local-readiness.md), [TDR-010](../../tdrs/TDR-010-strict-typescript.md), [TDR-011](../../tdrs/TDR-011-npm.md), [TDR-012](../../tdrs/TDR-012-project-layout.md), [TDR-013](../../tdrs/TDR-013-modular-monolith.md), [TDR-014](../../tdrs/TDR-014-nestjs.md), [TDR-021](../../tdrs/TDR-021-cli-pinning.md), [TDR-058](../../tdrs/TDR-058-unit-tests.md), [TDR-059](../../tdrs/TDR-059-integration-tests.md), [TDR-063](../../tdrs/TDR-063-delivery-pipelines.md), [TDR-064](../../tdrs/TDR-064-environment-parity.md), [TDR-069](../../tdrs/TDR-069-code-quality.md), [TDR-073](../../tdrs/TDR-073-quality-commands.md), [ARCH-048](../../ARCHITECTURE.md#arch-048), [ARCH-055](../../ARCHITECTURE.md#arch-055), [quality matrix](../../QUALITY.md), [closure requirements](../../../ref/TECHNICAL.md)
 - **Touches:** backend/, .github/workflows/, compose.prod.yaml
+- **Issue:** [#91](https://github.com/Mohamed-A-Zaki/task-management-app/issues/91)
 
 ## What
 Provide an independently buildable API container.

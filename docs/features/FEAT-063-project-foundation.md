@@ -4,6 +4,7 @@
 - **Date:** 2026-12-31
 - **Epic:** [EPIC-025](../epics/EPIC-025-platform-foundation.md)
 - **Depends on:** None
+- **Issue:** [#90](https://github.com/Mohamed-A-Zaki/task-management-app/issues/90)
 
 ## Summary
 R1 starts here before [registration and sign-in](FEAT-001-registration-and-sign-in.md). The team must demonstrate the shared foundation in a local production-like environment under [technical sections 9 and 10](../../ref/TECHNICAL.md).

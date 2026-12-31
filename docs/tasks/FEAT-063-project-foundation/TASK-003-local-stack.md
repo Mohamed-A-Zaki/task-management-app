@@ -9,6 +9,7 @@
 - **Blocked by:** [TASK-001](TASK-001-backend-bootstrap.md), [TASK-002](TASK-002-frontend-bootstrap.md) must be Done
 - **Sources:** [PRD-384](../../prds/PRD-384-local-readiness.md), [TDR-012](../../tdrs/TDR-012-project-layout.md), [TDR-013](../../tdrs/TDR-013-modular-monolith.md), [TDR-018](../../tdrs/TDR-018-redis-bullmq.md), [TDR-052](../../tdrs/TDR-052-secret-storage.md), [TDR-064](../../tdrs/TDR-064-environment-parity.md), [ARCH-048](../../ARCHITECTURE.md#arch-048), [ARCH-049](../../ARCHITECTURE.md#arch-049), [ARCH-056](../../ARCHITECTURE.md#arch-056), [quality matrix](../../QUALITY.md), [closure requirements](../../../ref/TECHNICAL.md)
 - **Touches:** compose.yaml, compose.prod.yaml, backend/src/common/config/, backend/src/entrypoints/
+- **Issue:** [#93](https://github.com/Mohamed-A-Zaki/task-management-app/issues/93)
 
 ## What
 Run both applications with private data services under validated configuration.

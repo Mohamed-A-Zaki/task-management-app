@@ -2,6 +2,7 @@
 
 - **Status:** Active
 - **Date:** 2026-12-30
+- **Issue:** [#17](https://github.com/Mohamed-A-Zaki/task-management-app/issues/17)
 
 ## Summary
 R3 covers Gantt and timeline, Workload and team. Users can schedule dependent tasks and inspect critical paths.

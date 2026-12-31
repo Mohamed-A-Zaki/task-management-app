@@ -2,6 +2,7 @@
 
 - **Status:** Active
 - **Date:** 2026-12-30
+- **Issue:** [#21](https://github.com/Mohamed-A-Zaki/task-management-app/issues/21)
 
 ## Summary
 R4 covers Messaging, Posts. Users can discuss work in channels and direct threads and create tasks from messages.

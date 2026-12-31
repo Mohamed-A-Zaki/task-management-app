@@ -2,6 +2,7 @@
 
 - **Status:** Active
 - **Date:** 2026-12-30
+- **Issue:** [#7](https://github.com/Mohamed-A-Zaki/task-management-app/issues/7)
 
 ## Summary
 R1 covers Task management, Status workflows, Subtasks and checklists, Bulk operations. Users can assign work with dates, priorities, tags and identifiers.

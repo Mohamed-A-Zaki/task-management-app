@@ -9,6 +9,7 @@
 - **Blocked by:** [TASK-003](TASK-003-local-stack.md), [TASK-009](TASK-009-durable-delivery.md), [TASK-011](TASK-011-authorized-realtime.md) must be Done
 - **Sources:** [PRD-390](../../prds/PRD-390-operational-alerts.md), [TDR-052](../../tdrs/TDR-052-secret-storage.md), [TDR-067](../../tdrs/TDR-067-observability.md), [ARCH-053](../../ARCHITECTURE.md#arch-053), [quality matrix](../../QUALITY.md), [closure requirements](../../../ref/TECHNICAL.md)
 - **Touches:** backend/src/common/logging/, backend/src/common/errors/, backend/src/entrypoints/, deploy/
+- **Issue:** [#103](https://github.com/Mohamed-A-Zaki/task-management-app/issues/103)
 
 ## What
 Report actionable failures through redacted telemetry.

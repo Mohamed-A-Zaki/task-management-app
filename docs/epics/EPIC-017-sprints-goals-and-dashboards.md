@@ -2,6 +2,7 @@
 
 - **Status:** Active
 - **Date:** 2026-12-30
+- **Issue:** [#19](https://github.com/Mohamed-A-Zaki/task-management-app/issues/19)
 
 ## Summary
 R3 covers Sprints, Goals, Dashboards and reports. Users can plan iterations, carry work forward and monitor velocity.

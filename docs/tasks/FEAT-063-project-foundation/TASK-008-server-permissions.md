@@ -9,6 +9,7 @@
 - **Blocked by:** [TASK-007](TASK-007-workspace-isolation.md) must be Done
 - **Sources:** [PRD-387](../../prds/PRD-387-server-permissions.md), [TDR-044](../../tdrs/TDR-044-permissions.md), [TDR-061](../../tdrs/TDR-061-permission-matrix.md), [DB-023](../../DATABASE.md#db-023), [ARCH-051](../../ARCHITECTURE.md#arch-051), workspaces, memberships, [quality matrix](../../QUALITY.md), [closure requirements](../../../ref/TECHNICAL.md)
 - **Touches:** backend/src/modules/access/, backend/src/common/permissions/, backend/test/
+- **Issue:** [#98](https://github.com/Mohamed-A-Zaki/task-management-app/issues/98)
 
 ## What
 Evaluate live resource and action grants through pure server policies.

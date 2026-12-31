@@ -2,6 +2,7 @@
 
 - **Status:** Active
 - **Date:** 2026-12-30
+- **Issue:** [#9](https://github.com/Mohamed-A-Zaki/task-management-app/issues/9)
 
 ## Summary
 R1 covers List and filters, Board, Calendar, Table, Activity and embeds. Users can search, group, sort and save views across locations.

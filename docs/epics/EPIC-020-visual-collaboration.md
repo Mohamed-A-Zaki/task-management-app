@@ -2,6 +2,7 @@
 
 - **Status:** Active
 - **Date:** 2026-12-30
+- **Issue:** [#22](https://github.com/Mohamed-A-Zaki/task-management-app/issues/22)
 
 ## Summary
 R4 covers Whiteboards, Mind maps and maps. Users can draw together and convert ideas to tasks.

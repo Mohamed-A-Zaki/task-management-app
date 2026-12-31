@@ -9,6 +9,7 @@
 - **Blocked by:** [TASK-004](TASK-004-database-baseline.md), [TASK-008](TASK-008-server-permissions.md) must be Done
 - **Sources:** [PRD-388](../../prds/PRD-388-event-processing.md), [TDR-018](../../tdrs/TDR-018-redis-bullmq.md), [TDR-054](../../tdrs/TDR-054-transactional-outbox.md), [TDR-055](../../tdrs/TDR-055-consumer-retries.md), [DB-024](../../DATABASE.md#db-024), [DB-025](../../DATABASE.md#db-025), [DB-026](../../DATABASE.md#db-026), [DB-027](../../DATABASE.md#db-027), [ARCH-049](../../ARCHITECTURE.md#arch-049), [ARCH-052](../../ARCHITECTURE.md#arch-052), outbox_events, event_deliveries, event_consumptions, [quality matrix](../../QUALITY.md), [closure requirements](../../../ref/TECHNICAL.md)
 - **Touches:** backend/src/common/outbox/, backend/src/common/queue/, backend/src/entrypoints/, backend/prisma/
+- **Issue:** [#99](https://github.com/Mohamed-A-Zaki/task-management-app/issues/99)
 
 ## What
 Relay durable per-consumer work through BullMQ.

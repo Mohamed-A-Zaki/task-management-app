@@ -9,6 +9,7 @@
 - **Blocked by:** [TASK-009](TASK-009-durable-delivery.md) must be Done
 - **Sources:** [PRD-393](../../prds/PRD-393-manual-delivery-closure.md), [PRD-388](../../prds/PRD-388-event-processing.md), [TDR-040](../../tdrs/TDR-040-database-roles.md), [TDR-044](../../tdrs/TDR-044-permissions.md), [TDR-055](../../tdrs/TDR-055-consumer-retries.md), [DB-027](../../DATABASE.md#db-027), [DB-028](../../DATABASE.md#db-028), [ARCH-047](../../ARCHITECTURE.md#arch-047), [ARCH-052](../../ARCHITECTURE.md#arch-052), event_deliveries, audit_logs, [quality matrix](../../QUALITY.md), [closure requirements](../../../ref/TECHNICAL.md)
 - **Touches:** backend/src/entrypoints/, backend/src/common/outbox/, backend/src/common/audit/, backend/prisma/
+- **Issue:** [#100](https://github.com/Mohamed-A-Zaki/task-management-app/issues/100)
 
 ## What
 Close a failed consumer delivery through an authenticated administrative command.

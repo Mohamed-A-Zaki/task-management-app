@@ -9,6 +9,7 @@
 - **Blocked by:** [TASK-002](TASK-002-frontend-bootstrap.md) must be Done
 - **Sources:** [PRD-389](../../prds/PRD-389-interface-direction.md), [TDR-026](../../tdrs/TDR-026-radix-components.md), [TDR-027](../../tdrs/TDR-027-tailwind.md), [TDR-028](../../tdrs/TDR-028-lucide.md), [TDR-030](../../tdrs/TDR-030-react-i18next.md), [TDR-031](../../tdrs/TDR-031-logical-layout.md), [TDR-033](../../tdrs/TDR-033-wcag-aa.md), [ARCH-054](../../ARCHITECTURE.md#arch-054), [tokens](../../design-system/tokens.md), [components](../../design-system/components.md), [rtl-and-i18n](../../design-system/rtl-and-i18n.md), [approved screen-free scope](../../design/README.md), [quality matrix](../../QUALITY.md), [closure requirements](../../../ref/TECHNICAL.md)
 - **Touches:** frontend/src/app/, frontend/src/shared/, frontend/e2e/
+- **Issue:** [#102](https://github.com/Mohamed-A-Zaki/task-management-app/issues/102)
 
 ## What
 Render shared controls with approved tokens and language direction.

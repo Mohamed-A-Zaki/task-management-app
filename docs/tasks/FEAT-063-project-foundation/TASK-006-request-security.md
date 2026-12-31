@@ -9,6 +9,7 @@
 - **Blocked by:** [TASK-005](TASK-005-session-store.md) must be Done
 - **Sources:** [PRD-385](../../prds/PRD-385-protected-access.md), [TDR-007](../../tdrs/TDR-007-route-guards.md), [TDR-045](../../tdrs/TDR-045-redis-limits.md), [TDR-047](../../tdrs/TDR-047-csrf-sessions.md), [TDR-048](../../tdrs/TDR-048-cookie-lax.md), [TDR-050](../../tdrs/TDR-050-content-security-policy.md), [TDR-051](../../tdrs/TDR-051-asvs-level-two.md), [ARCH-051](../../ARCHITECTURE.md#arch-051), [quality matrix](../../QUALITY.md), [closure requirements](../../../ref/TECHNICAL.md)
 - **Touches:** backend/src/common/, backend/src/modules/identity/, backend/test/
+- **Issue:** [#96](https://github.com/Mohamed-A-Zaki/task-management-app/issues/96)
 
 ## What
 Apply authentication, CSRF, header and rate controls at HTTP boundaries.

@@ -2,6 +2,7 @@
 
 - **Status:** Active
 - **Date:** 2026-12-30
+- **Issue:** [#10](https://github.com/Mohamed-A-Zaki/task-management-app/issues/10)
 
 ## Summary
 R1 covers Inbox and delivery, My work, Global search. Users can manage notifications across inbox, email and browser push.

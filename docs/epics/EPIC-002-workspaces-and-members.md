@@ -2,6 +2,7 @@
 
 - **Status:** Active
 - **Date:** 2026-12-30
+- **Issue:** [#4](https://github.com/Mohamed-A-Zaki/task-management-app/issues/4)
 
 ## Summary
 R1 covers Workspace lifecycle, Membership, Teams. Users can create, switch, transfer and recover workspaces.

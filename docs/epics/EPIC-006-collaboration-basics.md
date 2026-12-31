@@ -2,6 +2,7 @@
 
 - **Status:** Active
 - **Date:** 2026-12-30
+- **Issue:** [#8](https://github.com/Mohamed-A-Zaki/task-management-app/issues/8)
 
 ## Summary
 R1 covers Task discussions, Attachments, Live activity. Users can reply, mention teammates and resolve assigned comments.

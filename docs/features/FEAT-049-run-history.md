@@ -4,6 +4,7 @@
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-018](../epics/EPIC-018-automations.md)
 - **Depends on:** [FEAT-048](FEAT-048-automation-rules.md)
+- **Issue:** [#76](https://github.com/Mohamed-A-Zaki/task-management-app/issues/76)
 
 ## Summary
 Users can inspect retries, loop prevention and usage limits. This contributes to automations in R3.

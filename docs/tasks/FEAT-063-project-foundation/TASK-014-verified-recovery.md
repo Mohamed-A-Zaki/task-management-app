@@ -9,6 +9,7 @@
 - **Blocked by:** [TASK-004](TASK-004-database-baseline.md), [TASK-010](TASK-010-delivery-closure.md), [TASK-013](TASK-013-operational-alerts.md) must be Done
 - **Sources:** [PRD-391](../../prds/PRD-391-verified-recovery.md), [TDR-053](../../tdrs/TDR-053-encryption-boundaries.md), [TDR-068](../../tdrs/TDR-068-backup-recovery.md), [ARCH-056](../../ARCHITECTURE.md#arch-056), [DB-026](../../DATABASE.md#db-026), [DB-028](../../DATABASE.md#db-028), event_consumptions, audit_logs, [quality matrix](../../QUALITY.md), [closure requirements](../../../ref/TECHNICAL.md)
 - **Touches:** deploy/, compose.prod.yaml, backend/test/
+- **Issue:** [#104](https://github.com/Mohamed-A-Zaki/task-management-app/issues/104)
 
 ## What
 Demonstrate isolated recovery of PostgreSQL data and files.

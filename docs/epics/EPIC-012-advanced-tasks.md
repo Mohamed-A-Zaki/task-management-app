@@ -2,6 +2,7 @@
 
 - **Status:** Active
 - **Date:** 2026-12-30
+- **Issue:** [#14](https://github.com/Mohamed-A-Zaki/task-management-app/issues/14)
 
 ## Summary
 R2 covers Dependencies, Recurrence, Multiple lists. Users can track blockers and prevent dependency cycles.

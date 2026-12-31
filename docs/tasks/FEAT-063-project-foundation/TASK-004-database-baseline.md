@@ -9,6 +9,7 @@
 - **Blocked by:** [TASK-003](TASK-003-local-stack.md) must be Done
 - **Sources:** [PRD-384](../../prds/PRD-384-local-readiness.md), [TDR-016](../../tdrs/TDR-016-postgresql.md), [TDR-017](../../tdrs/TDR-017-prisma.md), [TDR-035](../../tdrs/TDR-035-postgres-version.md), [TDR-036](../../tdrs/TDR-036-native-uuidv7.md), [TDR-040](../../tdrs/TDR-040-database-roles.md), [TDR-041](../../tdrs/TDR-041-utc-instants.md), [TDR-042](../../tdrs/TDR-042-expand-contract.md), [TDR-043](../../tdrs/TDR-043-migration-deploy.md), [ARCH-050](../../ARCHITECTURE.md#arch-050), [DB-022](../../DATABASE.md#db-022), users, sessions, [quality matrix](../../QUALITY.md), [closure requirements](../../../ref/TECHNICAL.md)
 - **Touches:** backend/prisma/, backend/src/common/db/, .github/workflows/
+- **Issue:** [#94](https://github.com/Mohamed-A-Zaki/task-management-app/issues/94)
 
 ## What
 Establish a reviewed PostgreSQL baseline using separate migration and runtime roles.

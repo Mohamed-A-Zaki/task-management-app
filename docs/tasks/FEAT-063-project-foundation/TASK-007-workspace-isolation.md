@@ -9,6 +9,7 @@
 - **Blocked by:** [TASK-005](TASK-005-session-store.md) must be Done
 - **Sources:** [PRD-386](../../prds/PRD-386-workspace-isolation.md), [TDR-034](../../tdrs/TDR-034-workspace-rls.md), [TDR-037](../../tdrs/TDR-037-tenant-foreign-keys.md), [TDR-038](../../tdrs/TDR-038-tenant-transactions.md), [TDR-039](../../tdrs/TDR-039-membership-context.md), [TDR-040](../../tdrs/TDR-040-database-roles.md), [TDR-061](../../tdrs/TDR-061-permission-matrix.md), [DB-023](../../DATABASE.md#db-023), [ARCH-050](../../ARCHITECTURE.md#arch-050), workspaces, memberships, [quality matrix](../../QUALITY.md), [closure requirements](../../../ref/TECHNICAL.md)
 - **Touches:** backend/src/common/tenancy/, backend/src/modules/workspaces/, backend/prisma/, backend/test/
+- **Issue:** [#97](https://github.com/Mohamed-A-Zaki/task-management-app/issues/97)
 
 ## What
 Bind each tenant operation to one verified transaction context.
