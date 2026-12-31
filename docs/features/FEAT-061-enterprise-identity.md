@@ -1,6 +1,6 @@
 # FEAT-061: Enterprise identity
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-024](../epics/EPIC-024-enterprise.md)
 - **Depends on:** [FEAT-005](FEAT-005-membership.md), [FEAT-030](FEAT-030-plan-entitlements.md)

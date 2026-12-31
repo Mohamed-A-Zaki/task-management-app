@@ -3,7 +3,7 @@
 - **Status:** Approved
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-010](../features/FEAT-010-lists-and-lifecycle.md)
-- **Related:** [PRD-055](PRD-055-public-inheritance.md), [PRD-056](PRD-056-private-boundaries.md), [PRD-057](PRD-057-permission-precedence.md), [PRD-068](PRD-068-folder-hierarchy.md), [PRD-071](PRD-071-personal-ordering.md), [PRD-074](PRD-074-list-management.md), [PRD-081](PRD-081-quick-undo.md)
+- **Related:** [PRD-055](PRD-055-public-inheritance.md), [PRD-056](PRD-056-private-boundaries.md), [PRD-057](PRD-057-permission-precedence.md), [PRD-068](PRD-068-folder-hierarchy.md), [PRD-071](PRD-071-personal-ordering.md), [PRD-074](PRD-074-list-management.md), [PRD-316](PRD-316-r1-quick-undo.md)
 
 ## Context
 Relocating existing work can change its audience. Users need to know about expanded visibility before committing a move.

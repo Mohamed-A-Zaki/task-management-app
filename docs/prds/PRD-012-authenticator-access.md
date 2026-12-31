@@ -1,6 +1,7 @@
 # PRD-012: All users can opt into authenticator protection
 
-- **Status:** Approved
+- **Status:** Superseded by [PRD-305](PRD-305-r1-authenticator-access.md)
+- **Release successors:** R1 [PRD-305](PRD-305-r1-authenticator-access.md), R2 [PRD-349](PRD-349-r2-authenticator-eligibility-survives-tier-changes.md)
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-002](../features/FEAT-002-account-security.md)
 - **Related:** [PRD-001](PRD-001-one-account-per-email.md), [PRD-013](PRD-013-authenticator-enrollment.md), [PRD-014](PRD-014-sign-in-completion.md)

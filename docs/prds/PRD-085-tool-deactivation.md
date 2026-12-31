@@ -1,6 +1,7 @@
 # PRD-085: Active work blocks deactivation and saved data survives it
 
-- **Status:** Approved
+- **Status:** Superseded by [PRD-318](PRD-318-r1-tool-deactivation.md)
+- **Release successors:** R1 [PRD-318](PRD-318-r1-tool-deactivation.md), R3 [PRD-358](PRD-358-r3-time-tracking-cannot-stop-a-running-timer-through.md)
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-011](../features/FEAT-011-space-preferences.md)
 - **Related:** [PRD-082](PRD-082-clickapp-administration.md), [PRD-083](PRD-083-space-tools.md)

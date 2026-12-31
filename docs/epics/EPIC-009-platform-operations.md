@@ -1,6 +1,6 @@
 # EPIC-009: Platform operations
 
-- **Status:** Planned later
+- **Status:** Active
 - **Date:** 2026-12-30
 
 ## Summary

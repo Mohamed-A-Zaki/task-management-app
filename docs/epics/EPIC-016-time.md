@@ -1,6 +1,6 @@
 # EPIC-016: Time
 
-- **Status:** Planned later
+- **Status:** Active
 - **Date:** 2026-12-30
 
 ## Summary

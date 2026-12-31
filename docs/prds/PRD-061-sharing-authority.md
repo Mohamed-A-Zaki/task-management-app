@@ -1,6 +1,7 @@
 # PRD-061: Full access permits scoped sharing with people or teams
 
-- **Status:** Approved
+- **Status:** Superseded by [PRD-309](PRD-309-r1-sharing-authority.md)
+- **Release successors:** R1 [PRD-309](PRD-309-r1-sharing-authority.md), R2 [PRD-354](PRD-354-r2-guest-permissions-and-seat-checks-follow-the-commercial.md)
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-008](../features/FEAT-008-sharing-and-guests.md)
 - **Related:** [PRD-054](PRD-054-permission-levels.md), [PRD-056](PRD-056-private-boundaries.md), [PRD-057](PRD-057-permission-precedence.md), [PRD-062](PRD-062-access-sources.md), [PRD-063](PRD-063-guest-sharing-limits.md)

@@ -3,7 +3,7 @@
 - **Status:** Approved
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-002](../features/FEAT-002-account-security.md)
-- **Related:** [PRD-012](PRD-012-authenticator-access.md), [PRD-016](PRD-016-recovery-code-issue.md), [PRD-017](PRD-017-google-reauthentication.md)
+- **Related:** [PRD-305](PRD-305-r1-authenticator-access.md), [PRD-016](PRD-016-recovery-code-issue.md), [PRD-017](PRD-017-google-reauthentication.md)
 
 ## Context
 A scanned QR code alone cannot show that the app works. Premature activation could lock out the owner.

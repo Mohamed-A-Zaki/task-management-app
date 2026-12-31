@@ -1,6 +1,6 @@
 # FEAT-040: Data import
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-014](../epics/EPIC-014-forms-templates-and-import.md)
 - **Depends on:** [FEAT-012](FEAT-012-task-management.md)

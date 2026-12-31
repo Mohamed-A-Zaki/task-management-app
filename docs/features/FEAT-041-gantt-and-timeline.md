@@ -1,6 +1,6 @@
 # FEAT-041: Gantt and timeline
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-015](../epics/EPIC-015-planning-views.md)
 - **Depends on:** [FEAT-033](FEAT-033-dependencies.md)

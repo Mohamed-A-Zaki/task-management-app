@@ -3,7 +3,7 @@
 - **Status:** Approved
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-006](../features/FEAT-006-teams.md)
-- **Related:** [PRD-039](PRD-039-workspace-roles.md), [PRD-040](PRD-040-restricted-roles.md), [PRD-047](PRD-047-team-administration.md), [PRD-049](PRD-049-pending-team-membership.md), [PRD-052](PRD-052-team-removal.md)
+- **Related:** [PRD-039](PRD-039-workspace-roles.md), [PRD-306](PRD-306-r1-restricted-roles.md), [PRD-047](PRD-047-team-administration.md), [PRD-049](PRD-049-pending-team-membership.md), [PRD-052](PRD-052-team-removal.md)
 
 ## Context
 Cross-functional work can involve several groups. Team participation must respect the person's existing role.

@@ -1,6 +1,7 @@
 # PRD-077: Archived locations remain searchable without a retention deadline
 
-- **Status:** Approved
+- **Status:** Superseded by [PRD-313](PRD-313-r1-location-archive.md)
+- **Release successors:** R1 [PRD-313](PRD-313-r1-location-archive.md), R2 [PRD-355](PRD-355-r2-all-space-activation-paths-share-the-commercial-cap.md)
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-010](../features/FEAT-010-lists-and-lifecycle.md)
 - **Related:** [PRD-054](PRD-054-permission-levels.md), [PRD-059](PRD-059-hidden-items.md), [PRD-073](PRD-073-active-space-limit.md), [PRD-078](PRD-078-location-trash.md)

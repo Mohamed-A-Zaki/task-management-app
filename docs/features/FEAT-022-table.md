@@ -1,6 +1,6 @@
 # FEAT-022: Table
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-007](../epics/EPIC-007-core-views.md)
 - **Depends on:** [FEAT-019](FEAT-019-list-and-filters.md)

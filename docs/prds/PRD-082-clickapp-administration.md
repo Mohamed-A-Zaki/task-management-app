@@ -3,7 +3,7 @@
 - **Status:** Approved
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-011](../features/FEAT-011-space-preferences.md)
-- **Related:** [PRD-039](PRD-039-workspace-roles.md), [PRD-040](PRD-040-restricted-roles.md), [PRD-058](PRD-058-private-administration.md), [PRD-083](PRD-083-space-tools.md), [PRD-085](PRD-085-tool-deactivation.md)
+- **Related:** [PRD-039](PRD-039-workspace-roles.md), [PRD-306](PRD-306-r1-restricted-roles.md), [PRD-307](PRD-307-r1-private-administration.md), [PRD-317](PRD-317-r1-space-tools.md), [PRD-318](PRD-318-r1-tool-deactivation.md)
 
 ## Context
 Optional tools affect everyone working in a Space. Configuration rights must respect private Space boundaries.

@@ -1,6 +1,6 @@
 # FEAT-050: Messaging
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-019](../epics/EPIC-019-chat-and-posts.md)
 - **Depends on:** [FEAT-016](FEAT-016-task-discussions.md)

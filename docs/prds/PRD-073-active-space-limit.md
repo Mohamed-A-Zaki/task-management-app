@@ -3,7 +3,7 @@
 - **Status:** Approved
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-009](../features/FEAT-009-spaces-and-folders.md)
-- **Related:** [PRD-032](PRD-032-workspace-onboarding.md), [PRD-067](PRD-067-space-creation.md)
+- **Related:** [PRD-032](PRD-032-workspace-onboarding.md), [PRD-311](PRD-311-r1-space-creation.md), [PRD-355](PRD-355-r2-all-space-activation-paths-share-the-commercial-cap.md)
 
 ## Context
 A plan limit applies to the entire workspace. Archiving work must free capacity without allowing restoration to exceed the limit.

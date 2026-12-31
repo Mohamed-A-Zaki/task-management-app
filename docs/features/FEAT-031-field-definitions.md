@@ -1,6 +1,6 @@
 # FEAT-031: Field definitions
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-011](../epics/EPIC-011-custom-fields-and-types.md)
 - **Depends on:** [FEAT-013](FEAT-013-status-workflows.md), [FEAT-030](FEAT-030-plan-entitlements.md)

@@ -1,6 +1,6 @@
 # FEAT-038: Forms
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-014](../epics/EPIC-014-forms-templates-and-import.md)
 - **Depends on:** [FEAT-031](FEAT-031-field-definitions.md)

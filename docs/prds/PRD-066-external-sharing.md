@@ -3,7 +3,7 @@
 - **Status:** Approved
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-008](../features/FEAT-008-sharing-and-guests.md)
-- **Related:** [PRD-004](PRD-004-email-verification.md), [PRD-042](PRD-042-invitation-scope.md), [PRD-043](PRD-043-guest-invitations.md), [PRD-044](PRD-044-invitation-lifetime.md), [PRD-045](PRD-045-invitation-acceptance.md), [PRD-063](PRD-063-guest-sharing-limits.md), [PRD-064](PRD-064-internal-links.md)
+- **Related:** [PRD-004](PRD-004-email-verification.md), [PRD-042](PRD-042-invitation-scope.md), [PRD-327](PRD-327-r1-scoped-invitations.md), [PRD-044](PRD-044-invitation-lifetime.md), [PRD-045](PRD-045-invitation-acceptance.md), [PRD-310](PRD-310-r1-guest-sharing-limits.md), [PRD-064](PRD-064-internal-links.md)
 
 ## Context
 A workspace may share a single item with a new collaborator. Sending an invitation alone does not establish access.

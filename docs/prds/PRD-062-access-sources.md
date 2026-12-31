@@ -3,7 +3,7 @@
 - **Status:** Approved
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-008](../features/FEAT-008-sharing-and-guests.md)
-- **Related:** [PRD-054](PRD-054-permission-levels.md), [PRD-057](PRD-057-permission-precedence.md), [PRD-059](PRD-059-hidden-items.md), [PRD-061](PRD-061-sharing-authority.md), [PRD-065](PRD-065-share-revocation.md)
+- **Related:** [PRD-054](PRD-054-permission-levels.md), [PRD-057](PRD-057-permission-precedence.md), [PRD-059](PRD-059-hidden-items.md), [PRD-309](PRD-309-r1-sharing-authority.md), [PRD-065](PRD-065-share-revocation.md)
 
 ## Context
 A grant may come from another location or a team. Managers need to understand effective rights without exposing restricted ancestors.

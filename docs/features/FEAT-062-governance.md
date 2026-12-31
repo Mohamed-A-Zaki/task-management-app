@@ -1,6 +1,6 @@
 # FEAT-062: Governance
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-024](../epics/EPIC-024-enterprise.md)
 - **Depends on:** [FEAT-007](FEAT-007-access-inheritance.md), [FEAT-028](FEAT-028-export-and-audit.md), [FEAT-030](FEAT-030-plan-entitlements.md)

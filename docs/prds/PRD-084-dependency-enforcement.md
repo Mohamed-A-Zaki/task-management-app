@@ -3,7 +3,7 @@
 - **Status:** Approved
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-011](../features/FEAT-011-space-preferences.md)
-- **Related:** [PRD-083](PRD-083-space-tools.md), [PRD-085](PRD-085-tool-deactivation.md)
+- **Related:** [PRD-317](PRD-317-r1-space-tools.md), [PRD-318](PRD-318-r1-tool-deactivation.md), [PRD-356](PRD-356-r2-strict-mode-depends-on-active-dependencies.md), [PRD-357](PRD-357-r2-placement-settings-retain-secondary-list-data.md)
 
 ## Context
 A team may treat unfinished prerequisites as a warning or a hard constraint. This setting governs closure when Dependencies is enabled.

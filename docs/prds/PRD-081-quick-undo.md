@@ -1,6 +1,7 @@
 # PRD-081: Users can undo their latest move or deletion for 30 seconds
 
-- **Status:** Approved
+- **Status:** Superseded by [PRD-316](PRD-316-r1-quick-undo.md)
+- **Release successors:** R1 [PRD-316](PRD-316-r1-quick-undo.md), R2 [PRD-355](PRD-355-r2-all-space-activation-paths-share-the-commercial-cap.md)
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-010](../features/FEAT-010-lists-and-lifecycle.md)
 - **Related:** [PRD-073](PRD-073-active-space-limit.md), [PRD-075](PRD-075-location-moves.md), [PRD-078](PRD-078-location-trash.md), [PRD-079](PRD-079-trash-restoration-rights.md), [PRD-080](PRD-080-restoration-destination.md)

@@ -1,6 +1,7 @@
 # PRD-067: Owners, Admins and Members can create Spaces
 
-- **Status:** Approved
+- **Status:** Superseded by [PRD-311](PRD-311-r1-space-creation.md)
+- **Release successors:** R1 [PRD-311](PRD-311-r1-space-creation.md), R2 [PRD-355](PRD-355-r2-all-space-activation-paths-share-the-commercial-cap.md)
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-009](../features/FEAT-009-spaces-and-folders.md)
 - **Related:** [PRD-032](PRD-032-workspace-onboarding.md), [PRD-039](PRD-039-workspace-roles.md), [PRD-040](PRD-040-restricted-roles.md), [PRD-073](PRD-073-active-space-limit.md)

@@ -1,6 +1,6 @@
 # FEAT-012: Task management
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-005](../epics/EPIC-005-tasks.md)
 - **Depends on:** [FEAT-010](FEAT-010-lists-and-lifecycle.md)

@@ -1,6 +1,6 @@
 # FEAT-037: Wikis and publishing
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-013](../epics/EPIC-013-documents.md)
 - **Depends on:** [FEAT-036](FEAT-036-collaborative-docs.md)

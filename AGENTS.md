@@ -36,3 +36,18 @@ Everything the process produces lives in `docs/` (specs and plan only). Applicat
 - If `docs/tracker.md` is enabled, remind the user to run `/sdd:tracker sync` after steps and tasks; never run it unasked. GitHub issues created outside the plan are triaged, not ignored; an issue closed on GitHub does not make a task Done until it is verified.
 - Scaffolding and generation use the stack's CLIs (the commands recorded in the TDRs), never hand-written boilerplate: create the project with the framework's create command, add dependencies with the package manager, add library components and migrations with their CLIs.
 - Tasks are right-sized slices (not single steps, not whole features) and live in `docs/tasks/<feature-folder>/`.
+
+## Release rules for every session
+
+**Current release: R1.** Work one release at a time under [BUSINESS.md, section 16](ref/BUSINESS.md#L224). These release rules take precedence over any earlier instruction to work across releases or approve decisions automatically.
+
+1. Never create tasks, application code or migrations for a later release. Cross-release PRD classification is documentation only.
+2. Classify every PRD, including superseded records, in the [PRD index](docs/prds/README.md) by release R1 through R5. Report mixed-release decisions to the user before splitting them. Wait for their direction. A later-release clause in a mixed PRD is outside current implementation scope.
+3. Follow this order for each release, respecting the approval gates in [AGENTS.md](AGENTS.md).
+   - Review the release's PRDs first. Report assumptions, conflicts, omissions and every Not approved decision.
+   - Prepare only the TDRs needed for this release.
+   - Review and update the existing [architecture](ref/ARCHITECTURE.md), [database](ref/DATABASE.md) and [design system](ref/DESIGN-SYSTEM.md) in place. Never recreate them from scratch.
+   - Plan tasks only for the current release.
+   - Implement one task at a time in order. Do not close any task until all applicable conditions in [TECHNICAL.md, section 10](ref/TECHNICAL.md#L159) are met and verified.
+4. When information is missing or contradictory, stop the affected work and ask the user with choices. Put the recommendation first and "Not decided yet" last. Never assume an answer.
+5. At release end report completed work, remaining work and test results. Advance the current release only after explicit user approval. Approval of an individual step or task does not authorize a new release.

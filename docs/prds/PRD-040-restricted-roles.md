@@ -1,9 +1,10 @@
 # PRD-040: Limited Members and Guests see only shared work
 
-- **Status:** Approved
+- **Status:** Superseded by [PRD-306](PRD-306-r1-restricted-roles.md)
+- **Release successors:** R1 [PRD-306](PRD-306-r1-restricted-roles.md), R2 [PRD-350](PRD-350-r2-doc-publishing-and-direct-guest-access-remain-distinct.md)
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-005](../features/FEAT-005-membership.md)
-- **Related:** [PRD-039](PRD-039-workspace-roles.md), [PRD-042](PRD-042-invitation-scope.md), [PRD-043](PRD-043-guest-invitations.md)
+- **Related:** [PRD-039](PRD-039-workspace-roles.md), [PRD-042](PRD-042-invitation-scope.md), [PRD-210](PRD-210-scoped-invitations.md)
 
 ## Context
 External collaborators need project-specific access. Internal contributors may also work within a limited scope.

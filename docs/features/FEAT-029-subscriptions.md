@@ -1,6 +1,6 @@
 # FEAT-029: Subscriptions
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-010](../epics/EPIC-010-billing-and-limits.md)
 - **Depends on:** [FEAT-005](FEAT-005-membership.md)

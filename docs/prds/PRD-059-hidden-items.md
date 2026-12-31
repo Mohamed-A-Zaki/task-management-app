@@ -3,7 +3,7 @@
 - **Status:** Approved
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-007](../features/FEAT-007-access-inheritance.md)
-- **Related:** [PRD-046](PRD-046-membership-removal.md), [PRD-056](PRD-056-private-boundaries.md), [PRD-057](PRD-057-permission-precedence.md), [PRD-058](PRD-058-private-administration.md), [PRD-060](PRD-060-primary-list-access.md)
+- **Related:** [PRD-046](PRD-046-membership-removal.md), [PRD-056](PRD-056-private-boundaries.md), [PRD-057](PRD-057-permission-precedence.md), [PRD-307](PRD-307-r1-private-administration.md), [PRD-308](PRD-308-r1-primary-list-access.md)
 
 ## Context
 The existence of a restricted item can itself reveal information. Discovery and direct navigation must respect the same decision.

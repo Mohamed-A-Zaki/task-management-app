@@ -1,6 +1,6 @@
 # EPIC-006: Collaboration basics
 
-- **Status:** Planned later
+- **Status:** Active
 - **Date:** 2026-12-30
 
 ## Summary

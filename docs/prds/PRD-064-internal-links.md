@@ -3,7 +3,7 @@
 - **Status:** Approved
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-008](../features/FEAT-008-sharing-and-guests.md)
-- **Related:** [PRD-059](PRD-059-hidden-items.md), [PRD-061](PRD-061-sharing-authority.md), [PRD-065](PRD-065-share-revocation.md)
+- **Related:** [PRD-059](PRD-059-hidden-items.md), [PRD-309](PRD-309-r1-sharing-authority.md), [PRD-065](PRD-065-share-revocation.md)
 
 ## Context
 People copy links to coordinate work. A link can reach an unintended recipient.

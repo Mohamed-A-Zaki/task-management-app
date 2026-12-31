@@ -3,7 +3,7 @@
 - **Status:** Approved
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-010](../features/FEAT-010-lists-and-lifecycle.md)
-- **Related:** [PRD-054](PRD-054-permission-levels.md), [PRD-077](PRD-077-location-archive.md), [PRD-079](PRD-079-trash-restoration-rights.md), [PRD-080](PRD-080-restoration-destination.md), [PRD-081](PRD-081-quick-undo.md)
+- **Related:** [PRD-054](PRD-054-permission-levels.md), [PRD-313](PRD-313-r1-location-archive.md), [PRD-314](PRD-314-r1-trash-restoration-rights.md), [PRD-315](PRD-315-r1-restoration-destination.md), [PRD-316](PRD-316-r1-quick-undo.md)
 
 ## Context
 An accidental deletion can affect an entire project. A clear recovery window distinguishes deletion from archiving.

@@ -1,6 +1,6 @@
 # FEAT-052: Whiteboards
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-020](../epics/EPIC-020-visual-collaboration.md)
 - **Depends on:** [FEAT-012](FEAT-012-task-management.md)

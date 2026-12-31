@@ -3,7 +3,7 @@
 - **Status:** Approved
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-007](../features/FEAT-007-access-inheritance.md)
-- **Related:** [PRD-039](PRD-039-workspace-roles.md), [PRD-040](PRD-040-restricted-roles.md), [PRD-055](PRD-055-public-inheritance.md), [PRD-057](PRD-057-permission-precedence.md)
+- **Related:** [PRD-039](PRD-039-workspace-roles.md), [PRD-306](PRD-306-r1-restricted-roles.md), [PRD-055](PRD-055-public-inheritance.md), [PRD-057](PRD-057-permission-precedence.md)
 
 ## Context
 Shared work needs distinct levels of authority. Contributors need predictable boundaries for each level.

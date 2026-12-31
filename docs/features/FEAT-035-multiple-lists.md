@@ -1,6 +1,6 @@
 # FEAT-035: Multiple lists
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-012](../epics/EPIC-012-advanced-tasks.md)
 - **Depends on:** [FEAT-013](FEAT-013-status-workflows.md)

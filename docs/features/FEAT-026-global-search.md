@@ -1,6 +1,6 @@
 # FEAT-026: Global search
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-008](../epics/EPIC-008-notifications-and-home.md)
 - **Depends on:** [FEAT-012](FEAT-012-task-management.md)

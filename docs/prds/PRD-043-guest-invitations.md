@@ -1,6 +1,6 @@
 # PRD-043: Members can invite guests through authorized sharing
 
-- **Status:** Approved
+- **Status:** Superseded by [PRD-210](PRD-210-scoped-invitations.md)
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-005](../features/FEAT-005-membership.md)
 - **Related:** [PRD-040](PRD-040-restricted-roles.md), [PRD-042](PRD-042-invitation-scope.md), [PRD-045](PRD-045-invitation-acceptance.md)

@@ -6,9 +6,9 @@
 
 1. كل قاعدة هنا **Stated** ومعتمدة. متسألش عنها تاني.
 2. لو لقيت نقص أو تعارض، اسأل باختيارات. ممنوع تفترض.
-3. القرارات التقنية في `TECHNICAL.md` بس.
+3. السلوك هنا. التقنية في `TECHNICAL.md`، والهيكل في `ARCHITECTURE.md`، والبيانات في `DATABASE.md`، والشكل في `DESIGN-SYSTEM.md`. ترتيب القراءة وحل التعارض في `README.md`.
 4. اشتغل **إصدار إصدار** (القسم 16): طلّع PRDs وTasks للإصدار الحالي، نفّذه واختبره، وبعدين اللي بعده.
-5. الترتيب: PRDs ثم TDRs ثم Architecture ثم Database ثم Design System ثم Tasks ثم التنفيذ.
+5. الترتيب: PRDs ثم TDRs، وبعدهم **مراجعة** الأركتكتشر والداتابيز والديزاين سيستم الموجودين (متعملهمش من الأول)، ثم Tasks ثم التنفيذ.
 6. قسّم الشغل: Epic (موديول) ← Feature ← Task. معرّفات الـ Epics والـ Features في القسم 16.
 
 ## 1. الرؤية والعملاء
@@ -47,6 +47,21 @@
 **Teams:** مجموعات مستخدمين تتعمل لها Mention وAssign.
 **Custom Roles:** في Enterprise، تتبني من قائمة permissions فوق دور Member أو Limited.
 
+### 2.1 صلاحيات مستوى الـ Workspace
+
+| الفعل | Owner | Admin | Member | Limited | Guest |
+|---|---|---|---|---|---|
+| حذف الـ Workspace ونقل الملكية | ✅ | ❌ | ❌ | ❌ | ❌ |
+| الفوترة والأمان وClickApps | ✅ | ✅ | ❌ | ❌ | ❌ |
+| دعوة وإزالة الأعضاء، وTeams | ✅ | ✅ | ❌ | ❌ | ❌ |
+| دعوة Guest على عنصر عنده عليه `full` | ✅ | ✅ | ✅ | ❌ | ❌ |
+| إنشاء Space | ✅ | ✅ | ✅ | ❌ | ❌ |
+| رابط عام على عنصر عنده عليه `full` | ✅ | ✅ | ✅ | ❌ | ❌ |
+| إنشاء Dashboard وGoal وقناة | ✅ | ✅ | ✅ | ❌ | ❌ |
+| تصدير الـ Workspace، Audit Log | ✅ | ✅ | ❌ | ❌ | ❌ |
+
+غير كده، أي فعل على عنصر بيتحدد بمستوى الصلاحية عليه. الـ Limited Member والـ Guest بياخدوا المستوى المحدد وقت المشاركة.
+
 ## 3. الحساب والـ Workspace
 
 - تسجيل بإيميل وباسورد (10 حروف على الأقل) أو Google. التفعيل بالإيميل إجباري.
@@ -68,7 +83,7 @@
 - Subtasks لحد 7 مستويات، و1,000 subtask كحد أقصى للتاسك الأساسي.
 - كل Space وFolder وList: اسم، لون، أيقونة، وصف، عام أو خاص، Statuses، Views افتراضية.
 - العمليات: إنشاء، إعادة تسمية، ترتيب بالسحب، نقل، نسخ، أرشفة، حذف، Favorite.
-- **ClickApps:** تفعيل/تعطيل لكل Space: Sprints، Time Tracking، Time Estimates، Priorities، Tags، Dependencies، Multiple Lists، Sprint Points.
+- **ClickApps:** تفعيل/تعطيل لكل Space: Sprints، Time Tracking، Time Estimates، Priorities، Tags، Dependencies، Multiple Lists، Sprint Points، Strict Dependencies.
 
 ## 5. التاسكات
 
@@ -90,6 +105,12 @@
 - **الحذف:** يروح Trash لمدة 30 يوم مع الـ subtasks، والاسترجاع يرجعه لمكانه. **الأرشفة:** يختفي من الـ Views ويفضل في البحث.
 - **التعديل المتزامن:** كل حقل لوحده، وآخر كتابة تكسب، والتغيير يظهر للباقيين لحظيًا. الوصف تعديل تعاوني.
 - **Bulk actions** لحد 500 تاسك، مع ملخص للنجاح والفشل.
+
+**قواعد الوصول والعلاقات:**
+- الـ subtask في نفس List الأب وبياخد صلاحياته، ونقل الأب ينقل الشجرة كلها.
+- في الـ Multiple Lists الصلاحية من الـ List الأساسية بس، واللي ملوش وصول ليها ميشوفش التاسك في أي List تانية.
+- Assign أو Mention لشخص ملوش وصول: يظهر طلب مشاركة، ومفيش assign قبل المشاركة.
+- Dependency أو Relationship لتاسك مخفي تظهر "عنصر غير متاح" من غير أي تفاصيل.
 
 ## 6. Custom Fields
 
@@ -192,11 +213,17 @@ Slack، Microsoft Teams، Google Drive/Calendar، Gmail/Outlook (Email in task)�
 - Business: Dashboards، Timeline، Workload، Timesheets، Sprints reports، Webhooks، Private Docs/Views.
 - Enterprise: SAML، SCIM، Audit Logs، Custom Roles، دعم أولوية.
 
+**قاعدة الإتاحة:** أي ميزة مش مذكورة في Core أو Business أو Enterprise متاحة لكل الباقات، وبتتحدد بحدود الاستخدام بس.
+
+**فترة الـ Beta (R1):** كل الـ Workspaces على باقة `beta` من غير حدود الباقات، بحدود حماية بس: 10GB تخزين و100MB للملف و100 طلب API في الدقيقة.
+
 **الفوترة:** الاشتراك للـ Workspace كله، تجربة Business 14 يوم، Guests مش مدفوعين، إضافة عضو بتتحسب prorated. فشل الدفع: مهلة 7 أيام ثم read-only. الـ downgrade مبيمسحش بيانات؛ الزيادة عن الحد بتبقى read-only.
 
 **Admin Console:** الأعضاء، Teams، الأدوار، الأمان، ClickApps، الفوترة، الاستهلاك، Audit Log، Trash. وكمان **Super Admin** داخلي للمنصة (دعم، إيقاف Workspace، metrics) ومن غير وصول للمحتوى إلا بإذن مسجل.
 
 ## 16. خطة الإصدارات
+
+**ملاحظات R1:** قوالب الـ onboarding ثابتة (seed) لحد ما E14 يتعمل. تعديل الوصف التعاوني والبحث والمرفقات وفحص الملفات والتذكيرات داخلين في R1. **الاحتفاظ بالـ Audit Log:** سنة.
 
 | Epic | Features | الإصدار |
 |---|---|---|

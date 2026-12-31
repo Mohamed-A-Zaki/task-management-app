@@ -1,6 +1,6 @@
 # FEAT-028: Export and audit
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-009](../epics/EPIC-009-platform-operations.md)
 - **Depends on:** [FEAT-007](FEAT-007-access-inheritance.md)

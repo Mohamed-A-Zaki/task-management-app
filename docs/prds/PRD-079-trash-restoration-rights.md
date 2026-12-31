@@ -1,6 +1,7 @@
 # PRD-079: Role and prior access limit who can recover deleted locations
 
-- **Status:** Approved
+- **Status:** Superseded by [PRD-314](PRD-314-r1-trash-restoration-rights.md)
+- **Release successors:** R1 [PRD-314](PRD-314-r1-trash-restoration-rights.md), R2 [PRD-355](PRD-355-r2-all-space-activation-paths-share-the-commercial-cap.md)
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-010](../features/FEAT-010-lists-and-lifecycle.md)
 - **Related:** [PRD-039](PRD-039-workspace-roles.md), [PRD-058](PRD-058-private-administration.md), [PRD-078](PRD-078-location-trash.md), [PRD-080](PRD-080-restoration-destination.md), [PRD-081](PRD-081-quick-undo.md)

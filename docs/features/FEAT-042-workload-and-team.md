@@ -1,6 +1,6 @@
 # FEAT-042: Workload and team
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-015](../epics/EPIC-015-planning-views.md)
 - **Depends on:** [FEAT-019](FEAT-019-list-and-filters.md)

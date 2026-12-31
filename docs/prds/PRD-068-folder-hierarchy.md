@@ -3,7 +3,7 @@
 - **Status:** Approved
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-009](../features/FEAT-009-spaces-and-folders.md)
-- **Related:** [PRD-054](PRD-054-permission-levels.md), [PRD-067](PRD-067-space-creation.md), [PRD-069](PRD-069-location-details.md), [PRD-070](PRD-070-location-visibility.md)
+- **Related:** [PRD-054](PRD-054-permission-levels.md), [PRD-311](PRD-311-r1-space-creation.md), [PRD-069](PRD-069-location-details.md), [PRD-070](PRD-070-location-visibility.md)
 
 ## Context
 Small projects can keep Lists directly under a Space. Larger projects need grouping without unbounded nesting.

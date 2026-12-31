@@ -1,6 +1,6 @@
 # FEAT-044: Timesheets
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-016](../epics/EPIC-016-time.md)
 - **Depends on:** [FEAT-043](FEAT-043-time-tracking.md)

@@ -1,6 +1,7 @@
 # PRD-060: Only the primary List supplies inherited task permissions
 
-- **Status:** Approved
+- **Status:** Superseded by [PRD-308](PRD-308-r1-primary-list-access.md)
+- **Release successors:** R1 [PRD-308](PRD-308-r1-primary-list-access.md), R2 [PRD-353](PRD-353-r2-secondary-placements-never-expand-the-home-audience.md)
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-007](../features/FEAT-007-access-inheritance.md)
 - **Related:** [PRD-055](PRD-055-public-inheritance.md), [PRD-056](PRD-056-private-boundaries.md), [PRD-057](PRD-057-permission-precedence.md), [PRD-059](PRD-059-hidden-items.md)

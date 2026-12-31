@@ -1,6 +1,7 @@
 # PRD-058: Workspace authority alone does not expose private items
 
-- **Status:** Approved
+- **Status:** Superseded by [PRD-307](PRD-307-r1-private-administration.md)
+- **Release successors:** R1 [PRD-307](PRD-307-r1-private-administration.md), R5 [PRD-352](PRD-352-r5-exceptional-administration-is-audited-within-the-same-retention.md)
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-007](../features/FEAT-007-access-inheritance.md)
 - **Related:** [PRD-033](PRD-033-workspace-owner.md), [PRD-039](PRD-039-workspace-roles.md), [PRD-056](PRD-056-private-boundaries.md), [PRD-059](PRD-059-hidden-items.md)

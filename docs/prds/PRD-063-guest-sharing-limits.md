@@ -1,6 +1,7 @@
 # PRD-063: Free guests have read-only access to eligible shared items
 
-- **Status:** Approved
+- **Status:** Superseded by [PRD-310](PRD-310-r1-guest-sharing-limits.md)
+- **Release successors:** R1 [PRD-310](PRD-310-r1-guest-sharing-limits.md), R2 [PRD-350](PRD-350-r2-doc-publishing-and-direct-guest-access-remain-distinct.md), R2 [PRD-354](PRD-354-r2-guest-permissions-and-seat-checks-follow-the-commercial.md)
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-008](../features/FEAT-008-sharing-and-guests.md)
 - **Related:** [PRD-040](PRD-040-restricted-roles.md), [PRD-048](PRD-048-team-membership.md), [PRD-054](PRD-054-permission-levels.md), [PRD-057](PRD-057-permission-precedence.md), [PRD-061](PRD-061-sharing-authority.md)

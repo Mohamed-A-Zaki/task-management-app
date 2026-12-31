@@ -1,6 +1,6 @@
 # FEAT-032: Calculated fields
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-011](../epics/EPIC-011-custom-fields-and-types.md)
 - **Depends on:** [FEAT-031](FEAT-031-field-definitions.md)

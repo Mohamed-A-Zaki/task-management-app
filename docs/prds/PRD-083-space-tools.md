@@ -1,6 +1,7 @@
 # PRD-083: Optional tools are selected independently per Space
 
-- **Status:** Approved
+- **Status:** Superseded by [PRD-317](PRD-317-r1-space-tools.md)
+- **Release successors:** R1 [PRD-317](PRD-317-r1-space-tools.md), R2 [PRD-356](PRD-356-r2-strict-mode-depends-on-active-dependencies.md), R2 [PRD-357](PRD-357-r2-placement-settings-retain-secondary-list-data.md), R3 [PRD-358](PRD-358-r3-time-tracking-cannot-stop-a-running-timer-through.md), R3 [PRD-359](PRD-359-r3-sprint-points-become-available-with-sprint-planning.md)
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-011](../features/FEAT-011-space-preferences.md)
 - **Related:** [PRD-082](PRD-082-clickapp-administration.md), [PRD-084](PRD-084-dependency-enforcement.md), [PRD-085](PRD-085-tool-deactivation.md)

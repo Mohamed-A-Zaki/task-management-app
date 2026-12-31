@@ -1,6 +1,6 @@
 # FEAT-058: Assistant and credits
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-023](../epics/EPIC-023-artificial-intelligence.md)
 - **Depends on:** [FEAT-030](FEAT-030-plan-entitlements.md), [FEAT-036](FEAT-036-collaborative-docs.md), [FEAT-050](FEAT-050-messaging.md)

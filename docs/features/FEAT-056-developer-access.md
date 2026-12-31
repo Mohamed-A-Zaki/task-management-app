@@ -1,6 +1,6 @@
 # FEAT-056: Developer access
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-022](../epics/EPIC-022-api-and-integrations.md)
 - **Depends on:** [FEAT-030](FEAT-030-plan-entitlements.md)

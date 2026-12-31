@@ -1,6 +1,6 @@
 # FEAT-043: Time tracking
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-016](../epics/EPIC-016-time.md)
 - **Depends on:** [FEAT-012](FEAT-012-task-management.md)

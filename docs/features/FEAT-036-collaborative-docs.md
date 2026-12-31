@@ -1,6 +1,6 @@
 # FEAT-036: Collaborative docs
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-013](../epics/EPIC-013-documents.md)
 - **Depends on:** [FEAT-018](FEAT-018-live-activity.md)

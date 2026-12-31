@@ -3,7 +3,7 @@
 - **Status:** Approved
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-007](../features/FEAT-007-access-inheritance.md)
-- **Related:** [PRD-040](PRD-040-restricted-roles.md), [PRD-052](PRD-052-team-removal.md), [PRD-054](PRD-054-permission-levels.md), [PRD-055](PRD-055-public-inheritance.md), [PRD-056](PRD-056-private-boundaries.md), [PRD-060](PRD-060-primary-list-access.md)
+- **Related:** [PRD-306](PRD-306-r1-restricted-roles.md), [PRD-052](PRD-052-team-removal.md), [PRD-054](PRD-054-permission-levels.md), [PRD-055](PRD-055-public-inheritance.md), [PRD-056](PRD-056-private-boundaries.md), [PRD-308](PRD-308-r1-primary-list-access.md)
 
 ## Context
 Several grants can apply to the same person. The most local grant must be able to narrow as well as expand access.

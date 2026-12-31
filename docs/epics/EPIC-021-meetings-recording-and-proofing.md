@@ -1,6 +1,6 @@
 # EPIC-021: Meetings recording and proofing
 
-- **Status:** Planned later
+- **Status:** Active
 - **Date:** 2026-12-30
 
 ## Summary

@@ -1,6 +1,6 @@
 # FEAT-030: Plan entitlements
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-010](../epics/EPIC-010-billing-and-limits.md)
 - **Depends on:** [FEAT-029](FEAT-029-subscriptions.md)

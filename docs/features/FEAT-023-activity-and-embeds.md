@@ -1,6 +1,6 @@
 # FEAT-023: Activity and embeds
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-007](../epics/EPIC-007-core-views.md)
 - **Depends on:** [FEAT-018](FEAT-018-live-activity.md)

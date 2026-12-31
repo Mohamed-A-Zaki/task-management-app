@@ -3,7 +3,7 @@
 - **Status:** Approved
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-002](../features/FEAT-002-account-security.md)
-- **Related:** [PRD-001](PRD-001-one-account-per-email.md), [PRD-002](PRD-002-sign-in-methods.md), [PRD-003](PRD-003-password-minimum.md), [PRD-004](PRD-004-email-verification.md), [PRD-007](PRD-007-google-linking.md), [PRD-010](PRD-010-failed-sign-in-limit.md), [PRD-011](PRD-011-session-duration.md), [PRD-012](PRD-012-authenticator-access.md), [PRD-017](PRD-017-google-reauthentication.md), [PRD-018](PRD-018-recovery-sign-in.md)
+- **Related:** [PRD-001](PRD-001-one-account-per-email.md), [PRD-003](PRD-003-password-minimum.md), [PRD-004](PRD-004-email-verification.md), [PRD-007](PRD-007-google-linking.md), [PRD-010](PRD-010-failed-sign-in-limit.md), [PRD-011](PRD-011-session-duration.md), [PRD-305](PRD-305-r1-authenticator-access.md), [PRD-017](PRD-017-google-reauthentication.md), [PRD-018](PRD-018-recovery-sign-in.md), supersedes [PRD-002](PRD-002-sign-in-methods.md)
 
 ## Context
 [PRD-002](PRD-002-sign-in-methods.md) described successful sign-in without accounting for optional protection. This decision supersedes it while preserving both registration methods.

@@ -1,6 +1,7 @@
 # PRD-076: Duplicated locations are independent and exclude inaccessible work
 
-- **Status:** Approved
+- **Status:** Superseded by [PRD-312](PRD-312-r1-location-copies.md)
+- **Release successors:** R1 [PRD-312](PRD-312-r1-location-copies.md), R2 [PRD-355](PRD-355-r2-all-space-activation-paths-share-the-commercial-cap.md)
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-010](../features/FEAT-010-lists-and-lifecycle.md)
 - **Related:** [PRD-056](PRD-056-private-boundaries.md), [PRD-059](PRD-059-hidden-items.md), [PRD-068](PRD-068-folder-hierarchy.md), [PRD-073](PRD-073-active-space-limit.md), [PRD-074](PRD-074-list-management.md)

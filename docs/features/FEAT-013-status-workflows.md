@@ -1,6 +1,6 @@
 # FEAT-013: Status workflows
 
-- **Status:** Planned later
+- **Status:** Designing
 - **Date:** 2026-12-30
 - **Epic:** [EPIC-005](../epics/EPIC-005-tasks.md)
 - **Depends on:** [FEAT-012](FEAT-012-task-management.md)

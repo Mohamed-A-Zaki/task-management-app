@@ -1,6 +1,7 @@
 # PRD-080: Recovery returns work to its original location
 
-- **Status:** Approved
+- **Status:** Superseded by [PRD-315](PRD-315-r1-restoration-destination.md)
+- **Release successors:** R1 [PRD-315](PRD-315-r1-restoration-destination.md), R2 [PRD-355](PRD-355-r2-all-space-activation-paths-share-the-commercial-cap.md)
 - **Date:** 2026-12-30
 - **Feature:** [FEAT-010](../features/FEAT-010-lists-and-lifecycle.md)
 - **Related:** [PRD-068](PRD-068-folder-hierarchy.md), [PRD-073](PRD-073-active-space-limit.md), [PRD-078](PRD-078-location-trash.md), [PRD-079](PRD-079-trash-restoration-rights.md)
