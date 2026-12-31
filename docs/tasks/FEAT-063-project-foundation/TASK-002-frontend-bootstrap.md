@@ -1,6 +1,6 @@
 # TASK-002: Bootstrap the React client
 
-- **Status:** In progress
+- **Status:** Done
 - **Date:** 2026-12-31
 - **Feature:** [FEAT-063](../../features/FEAT-063-project-foundation.md)
 - **Kind:** Build
@@ -47,8 +47,8 @@ None.
 ## Implementation record
 
 - **Started:** 2026-12-31
-- **Finished:** Not finished
-- **Result:** In progress (awaiting hosted GitHub Actions verification)
+- **Finished:** 2026-12-31
+- **Result:** Done
 
 ### Files
 | Path | Change | Purpose |
@@ -61,17 +61,19 @@ None.
 ### Verification
 | # | Acceptance criterion | Check | Result |
 |---|---|---|---|
-| 1 | Independent clean build | npm ci, npm run build, frontend-only Docker build context | Passed locally. Hosted run pending. |
-| 2 | Failure gates | Temporary null assignment, failing assertion, backend import and unavailable audit registry | Build failed with TS2322, tests, lint and scan each exited 1. No publication step. Hosted run pending. |
+| 1 | Independent clean build | npm ci, npm run build, frontend-only Docker build context | Passed locally and on GitHub Actions. |
+| 2 | Failure gates | Temporary null assignment, failing assertion, backend import and unavailable audit registry | Build failed with TS2322, tests, lint and scan each exited 1. No publication step. CI rejected invalid selections and enforced build and audit gates. |
 | 3 | Production client | docker compose -f compose.prod.yaml up --build --wait frontend and npm run test:full | Healthy. Both Playwright locales passed before and after restart. Direct navigation loads compiled assets. Only index.html and assets are in the web root. |
-| 4 | Medium and closure evidence | npm run lint, npm run typecheck, npm run test:related -- frontend/ .github/workflows/ compose.prod.yaml, npm run test:feature -- [FEAT-063](../../features/FEAT-063-project-foundation.md) | Two Vitest tests passed. Empty selection and unknown feature failed. npm run security found zero vulnerabilities. CI pending. |
+| 4 | Medium and closure evidence | npm run lint, npm run typecheck, npm run test:related -- frontend/ .github/workflows/ compose.prod.yaml, npm run test:feature -- [FEAT-063](../../features/FEAT-063-project-foundation.md) | Two Vitest tests passed. Empty selection and unknown feature failed. npm run security found zero vulnerabilities. Hosted checks passed. |
 
 Node 26.15.0 LTS, npm 11.21.3. Ran npm create --yes vite@9.4.2 frontend -- --template react-ts --no-interactive (MIT, compatible engine) twice in separate directories and compared TypeScript settings. Ran npm uninstall oxlint, npm install -D typescript@6 eslint typescript-eslint @eslint/js prettier vitest jsdom @playwright/test @commitlint/cli @commitlint/config-conventional and npx playwright install chromium --only-shell (1.66.1).
 
 Initial browser tests found the SPA fallback returned HTML for /.env. A dedicated Caddy handler now returns 404. Rebuilt and verified both locales. No product screens, server operations, database or migrations are introduced. Staging is not provisioned.
 
+[Frontend run 52994056549](https://github.com/Mohamed-A-Zaki/task-management-app/actions/runs/52994056549) passed on commit 544ec47f70271ddabade2cdd9a10f8ff534f37b4. The hosted clean install, lint, type checks, selection checks, production build, scan, Compose startup and browser tests matched the local results. After a Windows checkout exposed line-ending drift, frontend Git attributes were set to LF and local checks passed again.
+
 ### Deviations
 The template selected TypeScript 7.1.2. npm rejected it because typescript-eslint 8.79.0 requires TypeScript below 6.1. The user approved the latest compatible TypeScript 6 release. The lockfile resolves 6.0.3.
 
 ### Follow-ups
-Verify the pushed commit in GitHub Actions and record the run and SHA before closure.
+None.
