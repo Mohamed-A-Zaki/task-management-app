@@ -27,15 +27,12 @@ jobs:
         run: npm run commitlint -- --from "${{ github.event.pull_request.base.sha }}" --to "${{ github.event.pull_request.head.sha }}"
       - run: npm run lint
       - run: npm run typecheck
-      - run: npm run test:related -- backend/ .github/workflows/ compose.prod.yaml
+      - run: npm run test:related -- backend/ .github/workflows/ compose.yaml compose.prod.yaml
       - name: Reject invalid selections
         run: |
           if npm run test:feature -- FEAT-999; then exit 1; fi
           if npm run test:related; then exit 1; fi
       - run: npm run build
       - run: npm run security
-      - run: docker compose -f ../compose.prod.yaml up --build --wait --wait-timeout 60 api
-      - if: failure()
-        run: docker compose -f ../compose.prod.yaml logs api
-      - if: always()
-        run: docker compose -f ../compose.prod.yaml down
+      - run: npm run test:services
+      - run: node test/stack.mjs

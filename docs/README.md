@@ -17,7 +17,7 @@ Features + PRDs -> TDRs -> Design System -> Product Design -> Database Design ->
 | 4 | Product Design | [`design/README.md`](design/README.md) | 15 | 15 | 0 | 0 | passed |
 | 5 | Database Design | [`DATABASE.md`](DATABASE.md) | 12 | 12 | 0 | 0 | passed |
 | 6 | Architecture | [`ARCHITECTURE.md`](ARCHITECTURE.md) | 15 | 15 | 0 | 0 | passed |
-| 7 | Tasks | [`tasks/README.md`](tasks/README.md) | 15 | 0 ready / 2 done | 0 | 13 | open (13 pending) |
+| 7 | Tasks | [`tasks/README.md`](tasks/README.md) | 15 | 0 ready / 2 done | 0 | 12 | open (12 pending) |
 | 8 | Implementation | code at the project root | - | - | - | - | tracked per task in [`tasks/README.md`](tasks/README.md) |
 
 | Epic | Status | Features done/total |

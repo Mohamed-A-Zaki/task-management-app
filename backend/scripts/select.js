@@ -8,7 +8,9 @@ function covered(value) {
   if (mode === 'feature') return value === 'FEAT-063';
   const normalized = value.replaceAll('\\', '/');
   const path = resolve(
-    /^(backend(?:\/|$)|\.github\/|compose\.prod\.yaml$)/.test(normalized)
+    /^(backend(?:\/|$)|\.github\/|deploy\/postgres\/|\.env\.example$|compose(?:\.prod)?\.yaml$)/.test(
+      normalized,
+    )
       ? '..'
       : '.',
     normalized,
@@ -20,6 +22,10 @@ function covered(value) {
       /^(src|test)(\/|$)/.test(file) ||
       [
         '../compose.prod.yaml',
+        '../compose.yaml',
+        '../deploy/postgres',
+        '../deploy/postgres/01-runtime.sql',
+        '../.env.example',
         '../.github/workflows',
         '../.github/workflows/backend.yml',
         'Dockerfile',
