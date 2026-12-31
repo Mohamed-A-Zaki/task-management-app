@@ -1,0 +1,3 @@
+# Local development uses the same private services and images as the production rehearsal.
+include:
+  - compose.prod.yaml

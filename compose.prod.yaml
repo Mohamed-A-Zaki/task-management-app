@@ -1,13 +1,94 @@
+x-redis: &redis
+  REDIS_HOST: redis
+  REDIS_PASSWORD: ${REDIS_PASSWORD:-}
+x-runtime: &runtime
+  <<: *redis
+  PGHOST: postgres
+  APP_DB_PASSWORD: ${APP_DB_PASSWORD:-}
+x-backend: &backend
+  build: ./backend
+  networks: [private]
+  depends_on:
+    postgres: {condition: service_healthy}
+    redis: {condition: service_healthy}
+  tmpfs: ["/run/foundation:uid=1000,gid=1000,mode=0700"]
+  healthcheck:
+    test: ["CMD", "test", "-f", "/run/foundation/ready"]
+    interval: 3s
+    timeout: 2s
+    retries: 15
+
 services:
-  api:
-    build: ./backend
+  postgres:
+    image: postgres:18-alpine
+    entrypoint:
+      - sh
+      - -ec
+      - |
+        for secret in "$$POSTGRES_PASSWORD" "$$APP_DB_PASSWORD"; do
+          case "$$secret" in
+            *[![:space:]]*) ;;
+            *) echo 'Missing PostgreSQL credentials' >&2; exit 1 ;;
+          esac
+        done
+        exec docker-entrypoint.sh postgres
+    networks: [private]
     environment:
+      POSTGRES_DB: tasks
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-}
+      APP_DB_PASSWORD: ${APP_DB_PASSWORD:-}
+    volumes:
+      - pgdata:/var/lib/postgresql
+      - ./deploy/postgres/01-runtime.sql:/docker-entrypoint-initdb.d/01-runtime.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "PGPASSWORD=\"$$APP_DB_PASSWORD\" psql -h 127.0.0.1 -U app -d tasks -c 'SELECT 1' >/dev/null"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+  redis:
+    image: redis:8-alpine
+    networks: [private]
+    environment:
+      REDISCLI_AUTH: ${REDIS_PASSWORD:-}
+    volumes: [redisdata:/data]
+    command:
+      - sh
+      - -ec
+      - |
+        test -n "$$REDISCLI_AUTH"
+        hash=$$(printf '%s' "$$REDISCLI_AUTH" | sha256sum | cut -d' ' -f1)
+        printf 'user default on #%s ~* &* +@all\n' "$$hash" > /tmp/redis.conf
+        exec docker-entrypoint.sh redis-server /tmp/redis.conf --appendonly yes --maxmemory-policy noeviction
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli ping | grep -qx PONG"]
+      interval: 3s
+      timeout: 2s
+      retries: 15
+  api:
+    <<: *backend
+    networks: [private, default]
+    environment:
+      <<: *runtime
       PORT: ${PORT:-3000}
     healthcheck:
       test: ["CMD", "node", "-e", "require('node:net').connect(Number(process.env.PORT),'127.0.0.1').on('connect',function(){this.end()}).on('error',()=>process.exit(1))"]
-      interval: 5s
+      interval: 3s
       timeout: 3s
-      retries: 6
+      retries: 15
+  worker:
+    <<: *backend
+    command: ["node", "dist/entrypoints/worker.js"]
+    environment:
+      <<: *runtime
+      READY_FILE: /run/foundation/ready
+  realtime:
+    <<: *backend
+    command: ["node", "dist/entrypoints/realtime.js"]
+    depends_on:
+      redis: {condition: service_healthy}
+    environment:
+      <<: *redis
+      READY_FILE: /run/foundation/ready
   frontend:
     build: ./frontend
     ports:
@@ -17,3 +98,9 @@ services:
       interval: 5s
       timeout: 3s
       retries: 6
+networks:
+  private:
+    internal: true
+volumes:
+  pgdata:
+  redisdata:

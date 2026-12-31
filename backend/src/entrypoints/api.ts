@@ -1,3 +1,2 @@
-import { apiPort, startApi } from '../bootstrap.js';
-
-await startApi(apiPort(process.env.PORT));
+import { start } from './runtime.js';
+await start('api');
