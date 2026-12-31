@@ -10,6 +10,8 @@ Everything the process produces lives in `docs/` (specs and plan only). Applicat
 
 ## How to work
 
+- For every implementation or delivery session, read [Task delivery](docs/TASK-DELIVERY.md) first. Follow its branch, CI, review and merge gates, including when continuing a task in a new thread. Offer the next step when authorization is missing.
+
 - **Implementing a task:** use `task-implementer` directly; it needs nothing else. One new session per task.
 - **Everything else:** start with the `spec-driven-development` skill (in `.agents/skills`). It detects where the project is, runs the next step with the right skill, stops between steps to confirm, and asks only at decision points.
 - Steps, gates, and statuses are defined in `.agents/skills/spec-driven-development/references/steps.md`. Read only the section for the current step.
@@ -20,7 +22,7 @@ Everything the process produces lives in `docs/` (specs and plan only). Applicat
 
 - UI tasks are built from Approved screens in `docs/design/`. Checks follow `docs/QUALITY.md` and the task's Risk.
 - Agents `sdd-qa` and `sdd-reviewer` (Claude Code, Codex) are for High risk tasks and finished features only.
-- Write code only for a task whose status is `Ready` in `docs/tasks/`, using `task-implementer`. One task at a time. Code goes at the project root, never inside `docs/`.
+- Start only a `Ready` task in `docs/tasks/` using `task-implementer`. Resume only your assigned in-progress task. One task per implementation session. Use only the current checkout. Never create additional Git worktrees or clones. Follow the [shared checkout rules](docs/TASK-DELIVERY.md#parallel-tasks) for approved batches. Code goes at the project root, never inside `docs/`.
 - Never build on anything marked `Not decided yet`, `Not approved`, or `Blocked`. A recommended option is not a decision.
 - Never edit a decided spec. Record a new decision and mark the old one `Superseded by ...`, then update everything that referenced it (use `impact <ID>`), in step order.
 - Stop and ask before moving from one step to the next, and between implemented tasks.
@@ -48,6 +50,6 @@ Everything the process produces lives in `docs/` (specs and plan only). Applicat
    - Prepare only the TDRs needed for this release.
    - Review and update the existing [architecture](ref/ARCHITECTURE.md), [database](ref/DATABASE.md) and [design system](ref/DESIGN-SYSTEM.md) in place. Never recreate them from scratch.
    - Plan tasks only for the current release.
-   - Implement one task at a time in order. Do not close any task until all applicable conditions in [TECHNICAL.md, section 10](ref/TECHNICAL.md#L159) are met and verified.
+   - Implement in order by default. Only an explicit user request for an [independent parallel batch](docs/TASK-DELIVERY.md#parallel-tasks) permits concurrent implementation within this feature and release. Confirm before starting another batch or task. Do not close any task until all applicable conditions in [TECHNICAL.md, section 10](ref/TECHNICAL.md#L159) are met and verified.
 4. When information is missing or contradictory, stop the affected work and ask the user with choices. Put the recommendation first and "Not decided yet" last. Never assume an answer.
 5. At release end report completed work, remaining work and test results. Advance the current release only after explicit user approval. Approval of an individual step or task does not authorize a new release.

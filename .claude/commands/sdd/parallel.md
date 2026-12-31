@@ -19,7 +19,7 @@ This command **only reports**. It does not start tasks, create branches, worktre
    - **Wave 2, 3, ... (after the previous wave is Done):** tasks that wait for dependencies.
    - **Not ready:** tasks that are Blocked or Not approved, or depend on tasks that are not Ready, with the reason.
    Use task IDs with a few words of title where it helps; do not paste the task files.
-3. Finish with one line: to implement a task, say `implement TASK-NNN` (one task at a time per working copy, and what to run in parallel is the user's choice).
+3. Finish with one line: to implement a task, say `implement TASK-NNN` or explicitly request a [shared checkout batch](../../../docs/TASK-DELIVERY.md#parallel-tasks) by task ID.
 
 ## Rules for "can run together"
 - Every dependency of the task is Done (or finished in an earlier wave).
