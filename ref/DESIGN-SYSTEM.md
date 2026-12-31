@@ -1,4 +1,4 @@
-# DESIGN-SYSTEM.md — TaskHub
+# DESIGN-SYSTEM.md — Nasaq (نَسَق)
 
 **الأساس:** shadcn/ui + Tailwind CSS، عربي (RTL) وإنجليزي، Light وDark. تسليم الملف للأيجنت معناه اعتماد القرارات اللي فيه.
 
@@ -104,13 +104,13 @@
 
 ## 3. الخطوط
 
-- **العربي:** IBM Plex Sans Arabic.
-- **الإنجليزي:** IBM Plex Sans.
+- **العربي:** Tajawal.
+- **الإنجليزي:** DM Sans.
 - **الأكواد والـ IDs:** IBM Plex Mono.
-- self-hosted بصيغة WOFF2 و`font-display: swap`، والأوزان 400 و500 و600 بس.
+- self-hosted بصيغة WOFF2 و`font-display: swap`، والأوزان 400, 500, 700 بس.
 
 ```
---font-sans: "IBM Plex Sans", "IBM Plex Sans Arabic", system-ui, sans-serif;
+--font-sans: "DM Sans", "Tajawal", system-ui, sans-serif;
 --font-mono: "IBM Plex Mono", ui-monospace, monospace;
 ```
 
@@ -351,7 +351,7 @@ disabled: `opacity .5` و`cursor: not-allowed`. أي كومبوننت جديد �
   --radius-sm: 4px;
   --radius-md: 6px;
   --radius-lg: 10px;
-  --font-sans: "IBM Plex Sans", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-sans: "DM Sans", "Tajawal", system-ui, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, monospace;
   --text-xs: 0.75rem;
   --text-xs--line-height: 1rem;
@@ -375,9 +375,24 @@ disabled: `opacity .5` و`cursor: not-allowed`. أي كومبوننت جديد �
 | ID | القرار | الحالة |
 |---|---|---|
 | DS-001 | Teal أساسي، Amber للتمييز، Stone للمحايد | Approved |
-| DS-002 | IBM Plex (Latin + Arabic + Mono) | Approved |
+| DS-002 | IBM Plex (Latin + Arabic + Mono) | Superseded by [DS-008](../docs/design-system/README.md#ds-008) |
 | DS-003 | Compact افتراضي مع اختيار comfortable | Approved |
 | DS-004 | Light وDark من أول يوم | Approved |
 | DS-005 | Borders قبل الظلال، وradius متوسط | Approved |
 | DS-006 | shadcn/ui + Lucide | Approved |
 | DS-007 | RTL وLTR من أول يوم | Approved |
+| [DS-008](../docs/design-system/README.md#ds-008) | Tajawal for Arabic, DM Sans for Latin, IBM Plex Mono for code | Approved |
+| [DS-009](../docs/design-system/README.md#ds-009) | Nasaq (نَسَق). Use the [light mark](nasaq-mark-light.svg) and [dark mark](nasaq-mark-dark.svg) without mirroring. | Approved |
+
+## 13. R1 identity application
+
+Apply the existing palette, density and type scale to [registration and sign-in](../docs/features/FEAT-001-registration-and-sign-in.md). Borrow interaction patterns from ClickUp while retaining the approved Nasaq (نَسَق) branding. See the [decision index](../docs/design-system/README.md).
+
+- Keep a visible label and associated error for each field. Use a generic authentication failure and a neutral recovery receipt. Never reveal account existence through copy, color or iconography.
+- Distinguish a pending email from a pending authenticator challenge. Neither grants workspace navigation. Offer address correction, resend and sign-out only in the email verification flow. Preserve the challenge gate for linked Google accounts.
+- Use the existing primary action, secondary controls and focus ring. Announce progress, validation, retry and access loss independently. Clear protected content when access is lost.
+- Apply the [inclusive-use matrix](../docs/prds/PRD-236-inclusive-use.md) in both languages and themes. Check email addresses and codes in RTL, keyboard order, error announcements and narrow-screen reflow. Record manual evidence separately from token calculations.
+
+### Identity prototype review
+
+Keep visible labels and localized hints. Empty fields follow page direction, names follow their content, email text remains LTR and passwords follow the interface. The revised prototype uses 38px controls on desktop and 40px with 16px input text on phones. Pair the form with an original day or night landscape. Final screen approval is pending.

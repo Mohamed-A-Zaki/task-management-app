@@ -95,7 +95,8 @@ flowchart LR
 
 | # | القرار | التفاصيل |
 |---|---|---|
-| 46 | Auth | Better Auth، sessions على السيرفر، cookies بـ httpOnly وSecure وSameSite |
+| 46 | <a id="auth-46"></a>Auth (Superseded by [TDR-001](../docs/tdrs/TDR-001-passport.md)) | Better Auth، sessions على السيرفر، cookies بـ httpOnly وSecure وSameSite |
+| 76 | Authentication | [NestJS with Passport](../docs/tdrs/TDR-001-passport.md). See the [R1 authentication decisions](../docs/tdrs/README.md) for session and verification requirements. |
 | 47 | Enterprise SSO | SAML/OIDC وSCIM (R5) |
 | 48 | Authorization | موديول `permissions` في الباك هو المصدر الوحيد، ويتطبق في API وrealtime وsearch وworkers وAI. الفرونت ياخد الصلاحيات الفعلية من الـ API للعرض بس |
 | 49 | API العام | Hashed tokens وOAuth 2.1 بـ scopes |

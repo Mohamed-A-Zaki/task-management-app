@@ -1,0 +1,56 @@
+@font-face{font-family:"Tajawal";src:url("tajawal-arabic-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Tajawal";src:url("tajawal-arabic-500-normal.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Tajawal";src:url("tajawal-arabic-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"DM Sans";src:url("dm-sans-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"DM Sans";src:url("dm-sans-latin-500-normal.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"DM Sans";src:url("dm-sans-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+*{box-sizing:border-box}body{--bg:#fafaf9;--card:#fff;--ink:#1c1917;--sub:#57534e;--line:#e7e5e4;--edge:#8a837e;--accent:#0f766e;--on:#fff;--wash:#ccfbf1;--error:#b91c1c;margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 "DM Sans","Tajawal","Segoe UI",sans-serif;min-height:100svh;display:flex;flex-direction:column}
+body.dark{--bg:#121110;--card:#1c1a19;--ink:#f5f5f4;--sub:#a8a29e;--line:#34302e;--edge:#78716c;--accent:#2dd4bf;--on:#042f2e;--wash:#134e4a;--error:#f87171}
+a,button{color:var(--accent);font:inherit;font-weight:500;text-decoration:none;cursor:pointer}button{background:none;border:0;padding:6px 0}button:hover,a:hover{text-decoration:underline}.btn,input,.item{display:block;width:100%;border:1px solid var(--edge);border-radius:6px;background:var(--card);color:var(--ink);min-height:38px;padding:6px 11px;font-size:14px}.btn:hover,.item:hover{background:var(--wash);text-decoration:none}.primary,.primary:hover{color:var(--on);background:var(--accent);border-color:var(--accent);margin-top:14px}.primary:hover{filter:brightness(.94)}label{display:block;font-weight:500;margin-top:11px}input{font-weight:400;line-height:1.4;margin-top:5px;font-family:inherit}small,footer,.hint{color:var(--sub);font-size:13px}.sep{display:flex;align-items:center;gap:12px;color:var(--sub);font-size:13px;margin:14px 0}.sep:before,.sep:after{content:"";height:1px;background:var(--line);flex:1}.center{text-align:center;margin:20px 0 0}.item{margin-top:12px;display:flex;align-items:center;gap:12px}.item b{color:var(--accent)}.item small{margin-inline-start:auto}.stamp{display:inline-flex;padding:13px;background:var(--wash);color:var(--accent);border-radius:12px;margin-bottom:16px}.stamp svg{width:30px;height:30px}button:disabled{color:var(--sub);cursor:default}.primary:disabled{color:var(--on)}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}[role=status]:not(:empty){margin-top:14px;background:var(--wash);padding:12px;border-radius:6px}.err{color:var(--error);font-weight:400;display:block}bdi{overflow-wrap:anywhere}html[dir=rtl] body{line-height:1.7}footer{font-size:12px}footer a{font-size:13px}nav button{min-height:36px}form .row{margin-top:6px}
+header,footer,nav,.brand,.row,#google{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header,footer{padding:18px clamp(16px,5vw,90px)}
+.brand{color:var(--ink);font-size:21px;font-weight:700;gap:8px}
+nav{gap:18px}nav button{color:var(--sub);font-size:13px}
+main{width:min(990px,94%);margin:auto;display:grid;grid-template-columns:1fr 1fr;align-items:stretch;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:10px;box-shadow:0 12px 42px #134e4a08}
+aside{position:relative;background:#e3f3ed;border-radius:15px;overflow:hidden;min-height:560px;color:#134e4a}
+.dark aside{background:#102f32;color:#ccfbf1}
+aside img{position:absolute;bottom:-1px;width:100%;inset-inline-start:0}
+aside div{position:relative;z-index:1;text-align:center;padding:46px 10px 0}
+aside strong{font-size:23px}aside p{margin:6px 0;color:inherit}
+article{width:min(332px,85%);margin:auto;padding:28px 0}
+h1{font-size:23px;line-height:1.35;margin:0 0 4px}
+h1+p{color:var(--sub);margin:0 0 21px}
+#google{justify-content:center}svg{width:17px;height:17px;display:block}
+input,.btn{height:38px;font-family:inherit;line-height:1.4}
+input::placeholder{color:var(--sub);opacity:1}
+input:placeholder-shown{direction:inherit;text-align:start}
+input[aria-invalid=true]{border-color:var(--error)}
+.password{position:relative;direction:inherit}.password input{padding-inline-end:40px}
+.password button{position:absolute;inset-inline-end:0;top:0;height:100%;width:38px;display:grid;place-items:center;color:var(--sub)}
+#forgot{font-size:13px;padding:0}.row{flex-wrap:wrap}
+#resend{height:auto}footer{flex-wrap:wrap}
+:lang(ar) body{font-family:Tajawal,"DM Sans",sans-serif;font-size:15px}
+html[dir=rtl] button,html[dir=rtl] label,html[dir=rtl] a{font-weight:700}
+html[dir=rtl] .brand{font-size:24px}
+[dir=rtl] #mail:not(:placeholder-shown){text-align:right;direction:ltr}
+@media(max-width:900px){aside div{padding-top:68px}aside strong{font-size:20px}}
+@media(max-width:740px){
+ main{display:flex;flex-direction:column;width:min(430px,96%);padding:6px;border-radius:16px}
+ aside{min-height:0;height:106px;border-radius:11px}
+ aside img{width:auto;height:100%;bottom:0;inset-inline-start:auto;right:0}
+ aside div{position:absolute;left:4%;width:54%;top:50%;transform:translateY(-50%);padding:0}
+ aside strong{font-size:16px;line-height:1.4;display:block}aside p{display:none}
+ article{width:90%;padding:20px 0}h1{font-size:21px}h1+p{margin-bottom:12px}
+ input{font-size:16px}input,.btn{height:40px}header,footer{padding:12px 15px}
+ footer span{order:3;width:100%;text-align:center}nav{gap:12px}
+}
+a.btn,.secondary{display:block;text-align:center;height:auto}
+.secondary{margin-top:12px;font-size:14px}
+details{margin-top:18px;border-top:1px solid var(--line);padding-top:10px;text-align:center;color:var(--sub);font-size:13px}
+summary{cursor:pointer}details select,.notice{font:inherit;color:var(--ink);background:var(--wash);padding:10px;border:0;border-radius:6px;width:100%;margin-top:10px}
+#code{text-align:center;letter-spacing:.35em;font-size:18px}
+.directory{display:grid;gap:5px;margin:10px 0}
+.directory .item{margin:0;font-size:13px;padding:5px 8px;min-height:30px;border-color:var(--line)}
+.directory b{font-variant-numeric:tabular-nums}
+body[data-screen="0"] article{padding:16px 0}
+body[data-screen="0"] aside img{bottom:0}

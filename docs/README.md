@@ -12,9 +12,9 @@ Features + PRDs -> TDRs -> Design System -> Product Design -> Database Design ->
 | # | Step | Output | Items | Approved | Not approved | Blocked | Gate |
 |---|---|---|---|---|---|---|---|
 | 1 | PRDs | [`prds/README.md`](prds/README.md) | 383 | 329 | 0 | 0 | passed |
-| 2 | TDRs | `tdrs/README.md` (not created yet) | 0 | 0 | 0 | 0 | - |
-| 3 | Design System | `design-system/README.md` (not created yet) | 0 | 0 | 0 | 0 | - |
-| 4 | Product Design | `design/README.md` (not created yet) | 0 | 0 | 0 | 0 | - |
+| 2 | TDRs | [`tdrs/README.md`](tdrs/README.md) | 69 | 69 | 0 | 0 | passed |
+| 3 | Design System | [`design-system/README.md`](design-system/README.md) | 9 | 8 | 0 | 0 | passed |
+| 4 | Product Design | [`design/README.md`](design/README.md) | 15 | 15 | 0 | 0 | passed |
 | 5 | Database Design | `DATABASE.md` (not created yet) | 0 | 0 | 0 | 0 | - |
 | 6 | Architecture | `ARCHITECTURE.md` (not created yet) | 0 | 0 | 0 | 0 | - |
 | 7 | Tasks | `tasks/README.md` (not created yet) | 0 | 0 ready / 0 done | 0 | 0 | - |
