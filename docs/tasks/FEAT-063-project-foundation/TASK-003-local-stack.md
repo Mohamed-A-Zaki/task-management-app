@@ -1,6 +1,6 @@
 # TASK-003: Rehearse the local runtime stack
 
-- **Status:** In progress
+- **Status:** Done
 - **Date:** 2026-12-31
 - **Feature:** [FEAT-063](../../features/FEAT-063-project-foundation.md)
 - **Kind:** Build
@@ -79,8 +79,8 @@ None.
 ## Implementation record
 
 - **Started:** 2026-12-31
-- **Finished:** Not finished
-- **Result:** In progress (awaiting hosted verification)
+- **Finished:** 2026-12-31
+- **Result:** Done
 
 ### Files
 | Path | Change | Purpose |
@@ -99,14 +99,16 @@ None.
 | 4 | API alone | providers.e2e-spec.ts and API-only startup | No queue or realtime providers started by API. |
 | 5 | Recovery | Restart data services and start applications again | Health, asset retrieval and API probe passed again. |
 | 6 | Secret handling | Scan startup errors, service logs and served HTML and JavaScript for generated markers | No markers found. |
-| 7 | High checks | lint, typecheck, related selection for all touched paths, e2e, security and build | 8 unit and 10 end-to-end tests passed locally. Empty selection and unknown feature rejected. Zero audit findings. Hosted checks pending. |
+| 7 | High checks | lint, typecheck, related selection for all touched paths, e2e, security and build | 8 unit and 10 end-to-end tests passed locally. Empty selection and unknown feature rejected. Zero audit findings. Hosted checks passed. |
 
 Node 26.15.0 and npm 11.21.3. Ran npm install pg ioredis bullmq socket.io @socket.io/redis-adapter and npm install -D @types/pg testcontainers. Ran npm run test:services, node test/stack.mjs compose.yaml and node test/stack.mjs with Docker Compose 5.8.1. Initial restart checks reused the old dynamic frontend port. The probe now resolves the current port on each visit. Corrected the temporary readiness mount syntax before repeating both runs.
 
 Independent sdd-qa and sdd-reviewer rechecks passed after adding PostgreSQL credential guards and provider-level isolation tests. No business handlers, user sessions, migrations or deployment are included.
 
+[Backend CI](https://github.com/Mohamed-A-Zaki/task-management-app/actions/runs/53000807864) and [Frontend CI](https://github.com/Mohamed-A-Zaki/task-management-app/actions/runs/53000807805) passed for 29249873cdbac8e519c73e46b388c9ef32fc011b. Hosted results matched the clean local install, build, lint, type checks, tests, audit and production rehearsal. Both frontend Playwright locales passed locally and on CI.
+
 ### Deviations
 Approved scope additions and connectivity choices are recorded under Q2 and Q3 above.
 
 ### Follow-ups
-Record the hosted runs and tested commit before closure.
+The migration task still needs its implementation plan after merge.
