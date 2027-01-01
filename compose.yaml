@@ -1,3 +1,71 @@
-# Local development uses the same private services and images as the production rehearsal.
-include:
-  - compose.prod.yaml
+name: task-management-dev
+
+x-backend: &backend
+  build:
+    context: ./backend
+    dockerfile: Dockerfile.dev
+  init: true
+  volumes:
+    - ./backend/src:/app/src:ro
+  environment:
+    TSC_WATCHFILE: FixedPollingInterval
+    TSC_WATCHDIRECTORY: FixedPollingInterval
+  depends_on:
+    postgres: {condition: service_healthy}
+    redis: {condition: service_healthy}
+
+services:
+  postgres:
+    extends: {file: compose.prod.yaml, service: postgres}
+  redis:
+    extends: {file: compose.prod.yaml, service: redis}
+  api:
+    <<: *backend
+    extends: {file: compose.prod.yaml, service: api}
+    command: ["npm", "run", "start:dev", "--", "--no-shell"]
+    ports: ["127.0.0.1:${DEV_API_PORT:-3000}:${PORT:-3000}"]
+  worker:
+    <<: *backend
+    extends: {file: compose.prod.yaml, service: worker}
+    # Nest can survive a failed child restart with a stale readiness file.
+    healthcheck:
+      test: ["CMD-SHELL", "test -f /run/foundation/ready && grep -azxq '[/]app/dist/entrypoints/worker' /proc/[0-9]*/cmdline"]
+      interval: 3s
+      retries: 3
+      start_period: 60s
+    command: ["npm", "run", "start:dev", "--", "--no-shell", "--entryFile", "entrypoints/worker"]
+  realtime:
+    <<: *backend
+    extends: {file: compose.prod.yaml, service: realtime}
+    # Nest can survive a failed child restart with a stale readiness file.
+    healthcheck:
+      test: ["CMD-SHELL", "test -f /run/foundation/ready && grep -azxq '[/]app/dist/entrypoints/realtime' /proc/[0-9]*/cmdline"]
+      interval: 3s
+      retries: 3
+      start_period: 60s
+    depends_on:
+      redis: {condition: service_healthy}
+    command: ["npm", "run", "start:dev", "--", "--no-shell", "--entryFile", "entrypoints/realtime"]
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.dev
+    init: true
+    ports: ["127.0.0.1:${DEV_FRONTEND_PORT:-5173}:5173"]
+    environment:
+      DEV_POLLING: "true"
+    volumes:
+      - ./frontend/src:/app/src:ro
+      - ./frontend/index.html:/app/index.html:ro
+      - ./frontend/vite.config.ts:/app/vite.config.ts:ro
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:5173/').then(r => process.exit(r.ok ? 0 : 1))"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+networks:
+  private:
+    internal: true
+volumes:
+  pgdata:
+  redisdata:

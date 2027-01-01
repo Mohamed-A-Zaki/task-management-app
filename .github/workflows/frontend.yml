@@ -38,6 +38,7 @@ jobs:
       - run: docker compose -f ../compose.prod.yaml up --build --wait --wait-timeout 60 frontend
       - run: npx playwright install --with-deps chromium --only-shell
       - run: npm run test:e2e
+      - run: node scripts/development.js
       - if: failure()
         run: docker compose -f ../compose.prod.yaml logs frontend
       - if: always()
