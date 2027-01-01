@@ -1,6 +1,6 @@
 # TASK-016: Enable live development in Compose
 
-- **Status:** In progress
+- **Status:** Done
 - **Date:** 2027-01-01
 - **Feature:** [FEAT-063](../../features/FEAT-063-project-foundation.md)
 - **Kind:** Build
@@ -55,8 +55,8 @@ Added [TDR-074](../../tdrs/TDR-074-development-reload.md). Production behavior u
 ## Implementation record
 
 - **Started:** 2026-12-31
-- **Finished:** Not finished
-- **Result:** In progress (awaiting hosted verification)
+- **Finished:** 2027-01-01
+- **Result:** Done
 
 ### Files
 | Path | Change | Purpose |
@@ -79,8 +79,10 @@ High checks in both projects included npm run lint, npm run typecheck, npm run t
 
 Docker Compose 5.8.1 built development images with Node 26.15.0 and npm ci. The original shell wrapper left the old API holding its port. Nest now uses --no-shell. Test fixtures moved to an ignored project directory after Windows file sharing and Playwright cleanup interfered with temporary mounts. Local sdd-qa passed. The sdd-reviewer recheck passed after adding child-process health checks and isolating the test port.
 
+[Frontend CI](https://github.com/Mohamed-A-Zaki/task-management-app/actions/runs/53173473106) and [Backend CI](https://github.com/Mohamed-A-Zaki/task-management-app/actions/runs/53173473109) passed on be27973f1313f157e2996b305639ce1ce2ee07db. Hosted live reload, recovery and production checks matched local results.
+
 ### Deviations
 None.
 
 ### Follow-ups
-Record final CI evidence before closure.
+None.
