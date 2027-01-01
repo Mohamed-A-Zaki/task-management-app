@@ -79,6 +79,7 @@
 | [TDR-071](TDR-071-prisma-session-store.md) | Use a Prisma adapter for express-session | Approved |
 | [TDR-072](TDR-072-persistent-cookie.md) | Renew persistent authentication cookies within browser limits | Approved |
 | [TDR-073](TDR-073-quality-commands.md) | Standardize npm quality scripts per project | Approved |
+| [TDR-074](TDR-074-development-reload.md) | Run live development services with Docker Compose | Approved |
 
 ## Stack at a glance
 
@@ -157,6 +158,7 @@
 | prisma-session-store | [Use a Prisma adapter for express-session](TDR-071-prisma-session-store.md) |
 | persistent-cookie | [Renew persistent authentication cookies within browser limits](TDR-072-persistent-cookie.md) |
 | quality-commands | [Standardize npm quality scripts per project](TDR-073-quality-commands.md) |
+| development-reload | [Run live development services with Docker Compose](TDR-074-development-reload.md) |
 
 ## Version policy
 

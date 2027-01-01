@@ -7,6 +7,21 @@ function covered(value) {
   if (mode === "feature") return value === "FEAT-063";
   if (!value.trim()) return false;
   const path = value.replaceAll("\\", "/");
+  const developmentPaths = [
+    "compose.yaml",
+    ".env.example",
+    "backend/Dockerfile.dev",
+    "frontend/Dockerfile.dev",
+    "frontend/vite.config.ts",
+    "frontend/scripts",
+    "frontend/scripts/development.js",
+    "frontend/scripts/select.js",
+    "backend/scripts/select.js",
+    ".github/workflows/frontend.yml",
+    "frontend/README.md",
+  ];
+  if (developmentPaths.includes(path.replace(/\/$/, "")))
+    return existsSync(resolve("..", path));
   const absolute = resolve(
     /^(frontend(?:\/|$)|\.github\/|compose\.prod\.yaml$|\.env\.example$)/.test(
       path,
